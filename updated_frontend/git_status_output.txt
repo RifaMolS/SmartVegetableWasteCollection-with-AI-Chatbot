@@ -1,0 +1,43 @@
+﻿On branch master
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   README.md
+	modified:   package-lock.json
+	modified:   package.json
+	deleted:    src/App.css
+	modified:   src/App.js
+	modified:   src/App.test.js
+	modified:   src/index.css
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	.env
+	.env.example
+	BACKEND_API_GAPS.md
+	BACKEND_FERTILIZER_REQUEST_INSTRUCTIONS.md
+	BACKEND_FULL_DYNAMIC_IMPLEMENTATION.md
+	BACKEND_INSTRUCTIONS_2026_07_01.md
+	END_TO_END_TEST_RESULTS_2026-06-10.md
+	FUNCTIONALITY_TEST_FLOW.md
+	FUNCTIONAL_AUDIT.md
+	GIVE_TO_BACKEND_WORKMATE.md
+	LATEST_WORKFLOW_VERIFICATION_2026-06-10.md
+	LIVE_BACKEND_AUDIT_2026-06-10.md
+	LIVE_TEST_BLOCKERS_2026-06-10.md
+	URGENT_BACKEND_INVENTORY_WAGE_FIX_2026-06-11.md
+	git_status_output.txt
+	postcss.config.js
+	public/images/
+	scripts/
+	src/api/
+	src/common/
+	src/dashboard/
+	src/data/
+	src/layouts/
+	src/lib/
+	src/modules/
+	src/shared/
+	tailwind.config.js
+
+no changes added to commit (use "git add" and/or "git commit -a")

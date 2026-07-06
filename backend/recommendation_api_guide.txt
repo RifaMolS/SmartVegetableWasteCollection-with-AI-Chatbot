@@ -1,0 +1,89 @@
+VeggieLoop - Fertilizer Recommendation API Integration Guide
+===========================================================
+
+Please use these API endpoints to connect the Fertilizer Recommendation feature.
+
+1. API Endpoint Base URL
+------------------------
+Target URL: http://192.168.1.74:8000/api/accounts/recommendations/
+
+NOTE: All requests require the Authorization token header:
+Authorization: Bearer <your_jwt_access_token>
+
+
+2. Create a Recommendation
+--------------------------
+Method: POST
+Headers: 
+  Content-Type: application/json
+  Authorization: Bearer <token>
+
+Request Body JSON Format:
+{
+  "preferred_crop": "Tomato",
+  "soil_type": "Loamy",
+  "area_acres": 1.50
+}
+
+Success Response (201 Created) JSON Format:
+{
+  "id": 1,
+  "preferred_crop": "Tomato",
+  "soil_type": "Loamy",
+  "area_acres": "1.50",
+  "recommended_fertilizer": 3,
+  "recommended_fertilizer_details": {
+    "id": 3,
+    "name": "EcoGro Compost",
+    "price_per_kg": "12.00",
+    "quantity_kg": "500.00",
+    "is_available": true
+  },
+  "recommended_quantity_kg": "15.00",
+  "reason": "EcoGro Compost is highly recommended for growing tomatoes in loamy soils.",
+  "created_at": "2026-06-10T11:58:35Z"
+}
+
+
+3. Get Past Recommendations History
+-----------------------------------
+Method: GET
+Headers:
+  Authorization: Bearer <token>
+
+Success Response (200 OK) JSON Format:
+[
+  {
+    "id": 1,
+    "preferred_crop": "Tomato",
+    "soil_type": "Loamy",
+    "area_acres": "1.50",
+    "recommended_fertilizer": 3,
+    "recommended_fertilizer_details": {
+      "id": 3,
+      "name": "EcoGro Compost",
+      "price_per_kg": "12.00",
+      "quantity_kg": "500.00",
+      "is_available": true
+    },
+    "recommended_quantity_kg": "15.00",
+    "reason": "EcoGro Compost is highly recommended for growing tomatoes in loamy soils.",
+    "created_at": "2026-06-10T11:58:35Z"
+  }
+]
+
+
+4. Algorithm & Dataset (For Trainer & Project Presentation)
+-----------------------------------------------------------
+If your trainer asks about the dataset, algorithm, and accuracy scores, you can find a complete set of files inside:
+Directory: accounts/Recommendation dataset/
+
+Files Available:
+- fertilizer_recommendation_dataset.csv     <- The dummy dataset containing 1,500 records.
+- generate_synthetic_dataset.py              <- Generates the 1,500 records using agricultural rules.
+- evaluate_algorithm.py                     <- Run this in pure Python (no installs needed!) to print the 97.67% accuracy score and classification report.
+- train_ml_model.py                         <- Standard Scikit-Learn Random Forest Classifier training script.
+- fertilizer_recommendation_algorithm_guide.md <- A detailed markdown technical report explaining the algorithms (Instance-based Weighted 1-NN and Random Forest Classifier) with equations, metrics, and feature importances to show your trainer.
+
+To run the quick accuracy test:
+Command: python "accounts/Recommendation dataset/evaluate_algorithm.py"

@@ -1,0 +1,1501 @@
+Row_ID,Crop_Type,Soil_Type,Area_Acres,Recommended_Fertilizer
+1,Carrot,Acidic Soil,7.54,Organic
+2,Chickpea,Alluvial,6.93,PK
+3,Cabbage,Sandy Loam,4.51,Organic
+4,Guava,Sandy,6.22,Organic
+5,Rubber,Clay,4.77,Organic
+6,Apple,Black Soil,7.13,NPK
+7,Cinnamon,Clay,9.59,Organic
+8,Cabbage,Loamy,1.42,NPK
+9,Mango,Acidic Soil,7.43,Organic
+10,Pomegranate,Alluvial,5.74,Organic
+11,Pineapple,Sandy Loam,2.33,Organic
+12,Guava,Clay Loam,9.86,NK
+13,Capsicum,Loamy,3.14,NPK
+14,Pineapple,Black Soil,4.02,NPK
+15,Millet,Alluvial,6.29,Urea
+16,Lentil,Black Soil,4.89,PK
+17,Groundnut,Laterite,8.51,PK
+18,Guava,Acidic Soil,8.15,Organic
+19,Bottle Gourd,Clay,9.17,NPK
+20,Papaya,Clay,6.73,Organic
+21,Strawberry,Black Soil,3.02,NPK
+22,Wheat,Clay Loam,7.6,NPK
+23,Radish,Laterite,2.58,NPK
+24,Turnip,Red Soil,1.36,NPK
+25,Carrot,Black Soil,6.46,NPK
+26,Rye,Sandy Loam,1.1,Organic
+27,Sugarcane,Sandy,2.89,Organic
+28,Banana,Alluvial,6.98,Organic
+29,Millet,Laterite,1.56,Organic
+30,Strawberry,Acidic Soil,9.56,Organic
+31,Mango,Sandy,7.74,Organic
+32,Cardamom,Clay Loam,8.5,NPK
+33,Ginger,Black Soil,4.05,NPK
+34,Watermelon,Acidic Soil,6.19,Organic
+35,Carrot,Laterite,8.85,NPK
+36,Orange,Clay,1.05,Organic
+37,Broccoli,Alluvial,7.45,NPK
+38,Wheat,Black Soil,1.72,Urea
+39,Coffee,Clay Loam,5.51,NPK
+40,Green Gram,Sandy,7.68,Organic
+41,Orange,Loamy,9.95,NK
+42,Soybean,Sandy,4.79,Organic
+43,Bottle Gourd,Laterite,0.7,NPK
+44,Groundnut,Acidic Soil,1.17,Organic
+45,Guava,Alluvial,9.1,Organic
+46,Brinjal,Sandy,2.76,Organic
+47,Green Gram,Sandy,1.76,Organic
+48,Sunflower,Clay,7.95,Organic
+49,Garlic,Alluvial,1.42,NPK
+50,Rye,Loamy,4.94,Organic
+51,Capsicum,Acidic Soil,4.32,Organic
+52,Cardamom,Clay,2.32,Organic
+53,Chickpea,Loamy,2.24,PK
+54,Brinjal,Red Soil,8.18,NPK
+55,Capsicum,Acidic Soil,6.7,Organic
+56,Banana,Alluvial,9.3,Organic
+57,Coffee,Loamy,5.11,Organic
+58,Radish,Acidic Soil,2.06,Urea
+59,Mango,Red Soil,3.21,NK
+60,Tea,Black Soil,2.3,NPK
+61,Blueberry,Sandy Loam,7.49,Organic
+62,Papaya,Acidic Soil,0.98,Organic
+63,Watermelon,Black Soil,1.04,NPK
+64,Cucumber,Alluvial,6.15,NPK
+65,Lemon,Loamy,1.64,NK
+66,Lentil,Sandy Loam,6.15,PK
+67,Rubber,Sandy Loam,5.87,Organic
+68,Mango,Clay,6.86,Organic
+69,Mango,Loamy,1.74,NK
+70,Strawberry,Laterite,9.33,NK
+71,Banana,Red Soil,6.4,NK
+72,Capsicum,Alluvial,5.61,NPK
+73,Cauliflower,Laterite,8.87,NPK
+74,Plum,Clay Loam,2.0,NK
+75,Onion,Sandy Loam,9.85,NPK
+76,Watermelon,Acidic Soil,6.84,Organic
+77,Cardamom,Black Soil,3.01,NPK
+78,Cinnamon,Clay Loam,3.18,NPK
+79,Peach,Clay,7.03,Organic
+80,Turmeric,Red Soil,2.89,NPK
+81,Blackberry,Alluvial,6.53,Organic
+82,Black Gram,Acidic Soil,3.67,Organic
+83,Mango,Black Soil,7.54,NPK
+84,Rye,Sandy,0.59,Organic
+85,Cinnamon,Sandy,0.84,Organic
+86,Chili,Loamy,1.71,NPK
+87,Black Gram,Laterite,2.5,PK
+88,Cardamom,Laterite,7.91,Organic
+89,Rice,Sandy Loam,7.62,Organic
+90,Lemon,Black Soil,9.77,NPK
+91,Rice,Acidic Soil,2.2,Organic
+92,Rice,Clay,3.03,Urea
+93,Cardamom,Loamy,8.79,Organic
+94,Groundnut,Clay,8.26,PK
+95,Orange,Clay,2.62,Organic
+96,Radish,Laterite,3.15,NPK
+97,Muskmelon,Laterite,6.59,Organic
+98,Wheat,Laterite,9.42,Organic
+99,Mango,Black Soil,6.02,NPK
+100,Bitter Gourd,Alluvial,6.17,NPK
+101,Papaya,Loamy,6.26,NK
+102,Potato,Sandy Loam,2.31,NPK
+103,Sorghum,Acidic Soil,5.44,Organic
+104,Ginger,Laterite,4.6,NPK
+105,Pea,Sandy Loam,3.48,PK
+106,Onion,Sandy,3.44,Organic
+107,Radish,Clay Loam,5.77,NPK
+108,Pomegranate,Black Soil,6.35,NPK
+109,Apple,Clay Loam,3.23,NK
+110,Parsnip,Red Soil,4.7,NPK
+111,Turnip,Red Soil,8.04,NPK
+112,Coffee,Alluvial,3.2,Organic
+113,Pea,Alluvial,8.28,PK
+114,Orange,Clay,8.16,Organic
+115,Black Gram,Clay,9.85,PK
+116,Brinjal,Red Soil,4.44,NPK
+117,Garlic,Loamy,5.2,NPK
+118,Apple,Alluvial,7.89,Organic
+119,Vanilla,Red Soil,0.98,Organic
+120,Cashew,Red Soil,1.77,NK
+121,Watermelon,Sandy,6.16,Organic
+122,Soybean,Sandy Loam,8.24,PK
+123,Rye,Sandy,4.74,Organic
+124,Sunflower,Red Soil,2.96,Organic
+125,Muskmelon,Sandy,5.1,Organic
+126,Soybean,Alluvial,7.28,PK
+127,Pea,Laterite,8.98,PK
+128,Cinnamon,Clay,4.14,Organic
+129,Green Gram,Alluvial,4.44,PK
+130,Sugarcane,Loamy,1.09,Organic
+131,Potato,Sandy Loam,9.49,Urea
+132,Sweet Potato,Acidic Soil,9.46,Organic
+133,Potato,Loamy,5.61,NPK
+134,Groundnut,Red Soil,2.58,PK
+135,Beetroot,Loamy,3.69,NPK
+136,Radish,Black Soil,8.48,NPK
+137,Wheat,Acidic Soil,9.12,Organic
+138,Beetroot,Alluvial,6.61,NPK
+139,Sugarcane,Black Soil,0.98,Urea
+140,Green Gram,Red Soil,3.61,PK
+141,Pomegranate,Clay Loam,7.64,NK
+142,Maize,Alluvial,4.97,Urea
+143,Blackberry,Laterite,2.63,NK
+144,Black Gram,Acidic Soil,9.52,Organic
+145,Barley,Sandy Loam,1.95,Organic
+146,Carrot,Sandy Loam,9.5,NPK
+147,Maize,Laterite,2.09,Organic
+148,Carrot,Black Soil,9.66,NPK
+149,Beetroot,Clay Loam,5.97,NPK
+150,Pomegranate,Loamy,9.44,NK
+151,Lentil,Alluvial,7.12,PK
+152,Cashew,Sandy Loam,7.94,Organic
+153,Rye,Laterite,1.16,Organic
+154,Banana,Loamy,8.31,NK
+155,Pineapple,Red Soil,7.22,NK
+156,Vanilla,Clay Loam,6.35,NPK
+157,Sweet Potato,Red Soil,4.64,NPK
+158,Millet,Laterite,8.59,Organic
+159,Cabbage,Clay Loam,8.88,NPK
+160,Sugarcane,Sandy Loam,6.3,Organic
+161,Beetroot,Red Soil,8.58,NPK
+162,Green Gram,Laterite,8.08,PK
+163,Muskmelon,Sandy,0.6,Organic
+164,Broccoli,Clay,7.34,NPK
+165,Lemon,Red Soil,6.64,NK
+166,Barley,Alluvial,3.3,Urea
+167,Lentil,Clay Loam,6.81,PK
+168,Watermelon,Laterite,4.54,NK
+169,Pea,Laterite,7.18,PK
+170,Maize,Clay,1.65,Urea
+171,Cashew,Sandy,9.53,Organic
+172,Garlic,Clay,7.52,NPK
+173,Watermelon,Sandy Loam,3.19,Organic
+174,Garlic,Clay Loam,2.66,NPK
+175,Banana,Sandy,1.7,Organic
+176,Blackberry,Sandy,3.28,Organic
+177,Tea,Alluvial,8.79,Organic
+178,Sunflower,Red Soil,4.68,Organic
+179,Blackberry,Clay Loam,9.44,NK
+180,Bottle Gourd,Loamy,5.17,NPK
+181,Blackberry,Black Soil,1.92,NPK
+182,Onion,Alluvial,9.94,NPK
+183,Rubber,Sandy Loam,6.16,Organic
+184,Vanilla,Loamy,4.78,Organic
+185,Rye,Clay Loam,5.9,NPK
+186,Capsicum,Clay,6.44,NPK
+187,Broccoli,Black Soil,2.78,NPK
+188,Coconut,Acidic Soil,4.38,Organic
+189,Sunflower,Clay Loam,0.81,NPK
+190,Mustard,Red Soil,1.18,Organic
+191,Mango,Sandy Loam,6.78,Organic
+192,Rye,Alluvial,5.67,Urea
+193,Millet,Black Soil,1.18,Urea
+194,Orange,Sandy Loam,7.62,Organic
+195,Mustard,Red Soil,1.68,Organic
+196,Radish,Clay Loam,5.25,NPK
+197,Broccoli,Sandy Loam,0.88,NPK
+198,Parsnip,Sandy Loam,2.88,NPK
+199,Barley,Clay Loam,5.97,NPK
+200,Cotton,Red Soil,5.43,Organic
+201,Muskmelon,Black Soil,9.97,NPK
+202,Tea,Alluvial,4.97,Organic
+203,Parsnip,Alluvial,8.65,NPK
+204,Tomato,Clay Loam,6.79,NPK
+205,Bitter Gourd,Red Soil,1.34,NPK
+206,Carrot,Loamy,8.72,NPK
+207,Apple,Sandy,4.89,Organic
+208,Vanilla,Laterite,6.42,Organic
+209,Soybean,Acidic Soil,2.43,Organic
+210,Mustard,Red Soil,8.87,Organic
+211,Beetroot,Sandy Loam,8.09,NPK
+212,Orange,Sandy,0.63,Organic
+213,Groundnut,Alluvial,4.88,PK
+214,Cinnamon,Red Soil,9.36,Organic
+215,Millet,Loamy,8.43,Organic
+216,Lentil,Red Soil,5.74,PK
+217,Turnip,Black Soil,8.71,NPK
+218,Rubber,Laterite,9.38,Organic
+219,Apple,Clay Loam,7.4,NK
+220,Tea,Black Soil,4.74,NPK
+221,Pea,Sandy,7.75,Organic
+222,Parsnip,Clay,9.82,NPK
+223,Potato,Clay,8.63,NPK
+224,Papaya,Red Soil,7.2,NK
+225,Potato,Black Soil,5.21,NPK
+226,Turmeric,Sandy Loam,3.65,NPK
+227,Soybean,Alluvial,5.5,PK
+228,Chili,Loamy,8.77,NPK
+229,Brinjal,Red Soil,7.92,NPK
+230,Pumpkin,Alluvial,8.59,NPK
+231,Wheat,Loamy,9.56,Organic
+232,Tea,Sandy,0.84,Organic
+233,Mustard,Clay,7.59,Organic
+234,Capsicum,Alluvial,4.71,NPK
+235,Beetroot,Acidic Soil,3.58,Organic
+236,Pigeon Pea,Laterite,4.59,PK
+237,Rice,Sandy Loam,6.98,Organic
+238,Cotton,Alluvial,6.29,Urea
+239,Lemon,Red Soil,9.17,NK
+240,Sugarcane,Clay Loam,4.87,NPK
+241,Sugarcane,Clay Loam,6.94,NPK
+242,Soybean,Laterite,9.88,PK
+243,Rye,Clay Loam,4.84,NPK
+244,Potato,Red Soil,1.51,NPK
+245,Pigeon Pea,Sandy Loam,3.31,PK
+246,Barley,Loamy,3.11,Organic
+247,Blackberry,Sandy Loam,7.58,Organic
+248,Mustard,Clay,6.27,Organic
+249,Garlic,Sandy Loam,2.88,NPK
+250,Chickpea,Alluvial,9.08,PK
+251,Orange,Red Soil,0.82,NK
+252,Cauliflower,Alluvial,9.14,NPK
+253,Rubber,Black Soil,2.41,NPK
+254,Pineapple,Sandy,5.27,Organic
+255,Coffee,Clay Loam,9.18,NPK
+256,Okra,Laterite,8.14,NPK
+257,Brinjal,Black Soil,7.66,NPK
+258,Pumpkin,Sandy,3.97,Organic
+259,Banana,Clay Loam,5.6,NK
+260,Mango,Sandy Loam,4.12,Organic
+261,Plum,Alluvial,6.91,Organic
+262,Parsnip,Sandy Loam,2.6,NPK
+263,Sugarcane,Clay Loam,6.67,NPK
+264,Black Gram,Acidic Soil,3.39,Organic
+265,Capsicum,Clay,8.93,NPK
+266,Strawberry,Laterite,6.87,NK
+267,Rubber,Sandy Loam,7.55,Organic
+268,Rubber,Alluvial,8.42,Organic
+269,Muskmelon,Acidic Soil,7.06,Organic
+270,Soybean,Clay,8.63,PK
+271,Plum,Sandy,9.07,Organic
+272,Blueberry,Loamy,3.12,NK
+273,Strawberry,Alluvial,6.8,Organic
+274,Barley,Acidic Soil,7.97,Organic
+275,Cauliflower,Sandy Loam,2.45,NPK
+276,Grape,Sandy Loam,2.55,Organic
+277,Pea,Black Soil,7.99,PK
+278,Muskmelon,Black Soil,9.88,NPK
+279,Cotton,Alluvial,6.78,NK
+280,Pigeon Pea,Clay,6.09,Organic
+281,Blackberry,Black Soil,7.55,NPK
+282,Bottle Gourd,Red Soil,4.76,NPK
+283,Cardamom,Red Soil,5.29,Organic
+284,Black Gram,Sandy,3.37,Organic
+285,Beetroot,Acidic Soil,9.99,Organic
+286,Rye,Alluvial,5.16,Urea
+287,Brinjal,Alluvial,3.56,NPK
+288,Cauliflower,Clay Loam,6.43,NPK
+289,Parsnip,Loamy,9.95,NPK
+290,Strawberry,Sandy,6.25,Organic
+291,Carrot,Sandy,7.35,Organic
+292,Spinach,Clay,4.43,NPK
+293,Radish,Loamy,7.43,NPK
+294,Papaya,Clay Loam,4.06,NK
+295,Sunflower,Alluvial,1.37,Organic
+296,Sorghum,Alluvial,7.57,Urea
+297,Cauliflower,Sandy,1.07,Organic
+298,Pea,Alluvial,4.4,PK
+299,Rye,Acidic Soil,9.7,Organic
+300,Pigeon Pea,Alluvial,5.99,PK
+301,Sweet Potato,Clay,8.55,NPK
+302,Plum,Alluvial,7.74,Organic
+303,Rye,Sandy,9.76,Organic
+304,Beetroot,Sandy Loam,9.33,NPK
+305,Millet,Acidic Soil,2.21,Organic
+306,Orange,Laterite,3.83,NK
+307,Chili,Sandy Loam,6.74,NPK
+308,Beetroot,Alluvial,7.59,NPK
+309,Rubber,Red Soil,3.74,Organic
+310,Parsnip,Sandy Loam,6.16,NPK
+311,Cinnamon,Black Soil,7.67,NPK
+312,Broccoli,Clay Loam,4.71,NPK
+313,Soybean,Loamy,3.1,PK
+314,Carrot,Laterite,4.58,NPK
+315,Tea,Sandy,6.84,Organic
+316,Pumpkin,Sandy Loam,1.02,NPK
+317,Green Gram,Black Soil,7.76,PK
+318,Cashew,Acidic Soil,5.23,Organic
+319,Cauliflower,Loamy,5.56,NPK
+320,Pigeon Pea,Alluvial,4.27,PK
+321,Sorghum,Acidic Soil,4.87,Organic
+322,Papaya,Sandy Loam,4.58,Organic
+323,Rubber,Clay Loam,1.59,PK
+324,Coffee,Sandy Loam,4.87,Organic
+325,Pineapple,Alluvial,4.65,Organic
+326,Sorghum,Sandy Loam,4.3,Organic
+327,Orange,Laterite,2.6,NK
+328,Brinjal,Sandy,6.52,Organic
+329,Garlic,Laterite,3.84,NPK
+330,Chili,Clay,1.48,NPK
+331,Cotton,Sandy Loam,1.95,Organic
+332,Brinjal,Black Soil,9.54,NPK
+333,Sugarcane,Sandy Loam,7.72,Organic
+334,Parsnip,Laterite,1.93,NPK
+335,Soybean,Clay Loam,8.07,PK
+336,Pigeon Pea,Sandy,1.2,Organic
+337,Bitter Gourd,Acidic Soil,4.0,Organic
+338,Cabbage,Sandy Loam,6.14,NPK
+339,Black Gram,Red Soil,9.14,PK
+340,Garlic,Laterite,6.25,NPK
+341,Blueberry,Red Soil,1.48,NK
+342,Peach,Alluvial,5.29,Organic
+343,Lentil,Red Soil,9.91,PK
+344,Coconut,Laterite,4.04,NK
+345,Rice,Laterite,6.95,Organic
+346,Pea,Alluvial,3.63,PK
+347,Potato,Clay Loam,2.89,NPK
+348,Cinnamon,Laterite,1.27,Organic
+349,Pear,Clay Loam,9.69,NK
+350,Pumpkin,Black Soil,6.15,NPK
+351,Orange,Sandy,4.08,Organic
+352,Cauliflower,Sandy,1.39,Organic
+353,Turnip,Laterite,0.67,NPK
+354,Green Gram,Laterite,9.5,PK
+355,Groundnut,Black Soil,1.97,PK
+356,Capsicum,Sandy,7.82,Organic
+357,Watermelon,Acidic Soil,6.79,Organic
+358,Cauliflower,Sandy Loam,4.08,NPK
+359,Coffee,Red Soil,0.92,Organic
+360,Lemon,Red Soil,6.3,NK
+361,Spinach,Clay,5.57,NPK
+362,Sunflower,Clay,3.99,Organic
+363,Soybean,Red Soil,7.81,PK
+364,Turmeric,Sandy,4.48,Organic
+365,Ginger,Sandy Loam,1.81,NPK
+366,Sweet Potato,Laterite,5.77,NPK
+367,Vanilla,Alluvial,3.21,Organic
+368,Millet,Red Soil,9.1,Organic
+369,Sorghum,Alluvial,9.49,Urea
+370,Spinach,Laterite,9.34,NPK
+371,Pumpkin,Sandy,4.05,Organic
+372,Broccoli,Laterite,2.63,NPK
+373,Capsicum,Laterite,8.02,NPK
+374,Mustard,Red Soil,7.11,Organic
+375,Sunflower,Red Soil,6.35,Organic
+376,Barley,Clay Loam,2.55,NPK
+377,Watermelon,Loamy,1.56,NK
+378,Onion,Alluvial,0.95,NPK
+379,Strawberry,Alluvial,1.55,Organic
+380,Wheat,Acidic Soil,6.5,Organic
+381,Chili,Clay Loam,4.58,NPK
+382,Lemon,Sandy Loam,4.46,Organic
+383,Broccoli,Sandy,9.76,Organic
+384,Watermelon,Sandy,5.32,Organic
+385,Barley,Loamy,8.8,Organic
+386,Potato,Laterite,2.91,NK
+387,Pear,Clay,7.46,Organic
+388,Pea,Black Soil,0.92,PK
+389,Cotton,Red Soil,9.82,Organic
+390,Cucumber,Black Soil,1.1,NPK
+391,Strawberry,Acidic Soil,3.29,Organic
+392,Ginger,Acidic Soil,3.5,Organic
+393,Pumpkin,Sandy,5.0,Organic
+394,Garlic,Clay Loam,3.89,NPK
+395,Pea,Clay Loam,1.68,PK
+396,Radish,Red Soil,9.0,NPK
+397,Cucumber,Red Soil,7.07,NPK
+398,Vanilla,Clay Loam,8.11,NPK
+399,Broccoli,Loamy,6.22,NPK
+400,Okra,Laterite,1.47,NPK
+401,Okra,Clay Loam,4.74,NPK
+402,Coffee,Red Soil,3.84,Organic
+403,Pigeon Pea,Sandy Loam,9.98,PK
+404,Blueberry,Alluvial,6.88,Organic
+405,Turnip,Black Soil,9.55,NPK
+406,Soybean,Acidic Soil,1.7,Organic
+407,Pineapple,Laterite,4.14,NK
+408,Cinnamon,Red Soil,9.51,Organic
+409,Brinjal,Sandy Loam,1.81,NPK
+410,Papaya,Clay Loam,2.87,NK
+411,Cucumber,Red Soil,5.42,NPK
+412,Cashew,Clay Loam,7.86,NK
+413,Green Gram,Sandy Loam,3.21,PK
+414,Tea,Clay,1.67,Organic
+415,Spinach,Black Soil,9.04,NPK
+416,Cabbage,Laterite,6.84,NPK
+417,Okra,Clay Loam,8.59,NPK
+418,Cotton,Laterite,5.33,Organic
+419,Ginger,Black Soil,2.75,NPK
+420,Pineapple,Sandy,5.94,Organic
+421,Cauliflower,Sandy Loam,8.9,NPK
+422,Pumpkin,Red Soil,5.49,NPK
+423,Brinjal,Black Soil,9.74,NPK
+424,Spinach,Red Soil,6.96,NPK
+425,Cucumber,Black Soil,4.61,NPK
+426,Blueberry,Alluvial,5.42,Organic
+427,Coconut,Laterite,9.38,NK
+428,Vanilla,Clay Loam,8.54,NPK
+429,Muskmelon,Black Soil,6.44,NPK
+430,Cabbage,Sandy,6.59,Organic
+431,Cinnamon,Black Soil,6.76,NPK
+432,Peach,Sandy Loam,0.89,Organic
+433,Broccoli,Acidic Soil,9.51,Organic
+434,Mango,Clay,7.79,Organic
+435,Beetroot,Red Soil,8.95,NPK
+436,Onion,Red Soil,2.83,NPK
+437,Radish,Clay Loam,4.81,NPK
+438,Coconut,Red Soil,4.45,NK
+439,Peach,Sandy Loam,1.86,Organic
+440,Papaya,Laterite,9.77,NK
+441,Plum,Sandy,5.84,Organic
+442,Sugarcane,Alluvial,3.04,Urea
+443,Capsicum,Acidic Soil,3.26,Organic
+444,Rubber,Clay,9.65,Organic
+445,Parsnip,Sandy Loam,7.35,NPK
+446,Coconut,Red Soil,9.96,NK
+447,Orange,Red Soil,0.72,NK
+448,Turmeric,Red Soil,9.68,NPK
+449,Pigeon Pea,Acidic Soil,0.98,Organic
+450,Sunflower,Clay Loam,5.6,NPK
+451,Sorghum,Black Soil,8.88,Urea
+452,Radish,Laterite,0.93,NPK
+453,Garlic,Laterite,5.76,NPK
+454,Turmeric,Red Soil,7.76,NPK
+455,Cashew,Black Soil,9.76,NPK
+456,Peach,Sandy,9.42,Organic
+457,Ginger,Sandy Loam,5.34,NPK
+458,Black Gram,Acidic Soil,1.8,Organic
+459,Sunflower,Sandy,4.84,Organic
+460,Turnip,Black Soil,3.62,NPK
+461,Coconut,Loamy,9.91,NK
+462,Onion,Sandy Loam,3.7,NPK
+463,Wheat,Red Soil,7.23,Organic
+464,Barley,Laterite,3.65,Organic
+465,Rubber,Sandy Loam,3.42,Organic
+466,Beetroot,Sandy Loam,5.01,NPK
+467,Guava,Acidic Soil,6.04,Organic
+468,Pomegranate,Black Soil,8.31,NPK
+469,Carrot,Clay,0.68,NPK
+470,Cinnamon,Loamy,7.06,Organic
+471,Sunflower,Acidic Soil,7.2,Organic
+472,Parsnip,Red Soil,5.49,NPK
+473,Cotton,Red Soil,9.17,Organic
+474,Pigeon Pea,Clay Loam,6.3,PK
+475,Lentil,Clay Loam,5.8,PK
+476,Onion,Clay Loam,7.2,NPK
+477,Tea,Laterite,5.06,Organic
+478,Muskmelon,Clay Loam,1.66,NPK
+479,Pomegranate,Loamy,8.27,NK
+480,Chili,Clay Loam,0.9,NPK
+481,Broccoli,Laterite,9.28,NPK
+482,Sweet Potato,Clay,2.42,NPK
+483,Millet,Black Soil,1.54,Urea
+484,Lemon,Clay,0.98,Organic
+485,Groundnut,Clay,1.0,PK
+486,Sunflower,Alluvial,6.97,Organic
+487,Coconut,Loamy,6.7,NK
+488,Sunflower,Red Soil,6.68,Organic
+489,Mustard,Laterite,3.21,Organic
+490,Cabbage,Sandy Loam,2.71,NPK
+491,Bitter Gourd,Black Soil,4.47,NPK
+492,Bitter Gourd,Loamy,7.99,NPK
+493,Okra,Acidic Soil,0.59,Organic
+494,Cardamom,Laterite,3.2,Organic
+495,Watermelon,Red Soil,8.95,NK
+496,Turmeric,Red Soil,3.09,NPK
+497,Pea,Black Soil,7.45,PK
+498,Cucumber,Acidic Soil,7.5,Organic
+499,Garlic,Black Soil,6.3,NPK
+500,Radish,Loamy,5.4,NPK
+501,Capsicum,Black Soil,9.83,NPK
+502,Lentil,Acidic Soil,2.98,Organic
+503,Millet,Laterite,3.37,Organic
+504,Banana,Clay Loam,6.71,NK
+505,Blueberry,Alluvial,4.92,Organic
+506,Turmeric,Clay Loam,7.06,NPK
+507,Okra,Laterite,6.34,NPK
+508,Chickpea,Red Soil,1.96,PK
+509,Plum,Loamy,7.17,NK
+510,Wheat,Clay,7.74,Urea
+511,Broccoli,Sandy,4.74,Organic
+512,Brinjal,Sandy Loam,1.57,NPK
+513,Turmeric,Clay,5.94,NPK
+514,Parsnip,Sandy,4.7,Organic
+515,Tea,Alluvial,9.04,Organic
+516,Blueberry,Red Soil,1.75,NK
+517,Blueberry,Sandy,4.89,Organic
+518,Barley,Loamy,2.92,NPK
+519,Brinjal,Acidic Soil,4.53,Organic
+520,Blueberry,Alluvial,9.87,Organic
+521,Mustard,Loamy,2.21,Organic
+522,Rubber,Laterite,9.93,Organic
+523,Pomegranate,Loamy,1.26,NK
+524,Chickpea,Laterite,1.63,PK
+525,Pumpkin,Sandy,1.71,Organic
+526,Apple,Acidic Soil,9.8,Organic
+527,Rye,Sandy,4.1,Organic
+528,Strawberry,Laterite,1.97,NK
+529,Carrot,Acidic Soil,8.19,Organic
+530,Barley,Clay,2.46,Urea
+531,Bitter Gourd,Red Soil,6.18,NPK
+532,Blackberry,Clay,7.54,Organic
+533,Guava,Sandy,2.56,Organic
+534,Blueberry,Black Soil,5.29,NPK
+535,Papaya,Sandy Loam,6.18,Organic
+536,Parsnip,Clay,3.37,NPK
+537,Vanilla,Clay,4.43,Organic
+538,Cotton,Loamy,5.78,Organic
+539,Pear,Loamy,7.97,NK
+540,Rubber,Loamy,1.92,Organic
+541,Wheat,Red Soil,2.79,Organic
+542,Chili,Red Soil,9.19,NPK
+543,Rubber,Sandy,5.53,Organic
+544,Maize,Clay,3.64,Urea
+545,Spinach,Laterite,1.38,NPK
+546,Garlic,Acidic Soil,3.05,Organic
+547,Black Gram,Alluvial,2.29,PK
+548,Green Gram,Red Soil,2.48,PK
+549,Onion,Acidic Soil,2.51,Organic
+550,Cashew,Red Soil,9.19,NK
+551,Grape,Loamy,9.19,NK
+552,Mustard,Loamy,4.93,Organic
+553,Orange,Clay Loam,3.92,NK
+554,Sugarcane,Alluvial,8.13,Urea
+555,Papaya,Clay,4.02,Organic
+556,Groundnut,Black Soil,0.65,PK
+557,Rubber,Clay Loam,1.95,NPK
+558,Pomegranate,Sandy Loam,8.42,Organic
+559,Peach,Clay Loam,7.75,NK
+560,Tea,Red Soil,2.1,Organic
+561,Coffee,Black Soil,7.34,NPK
+562,Blueberry,Sandy,0.82,Organic
+563,Blackberry,Acidic Soil,4.42,Organic
+564,Guava,Alluvial,7.22,Urea
+565,Plum,Acidic Soil,6.37,Organic
+566,Sweet Potato,Red Soil,0.65,NPK
+567,Rice,Acidic Soil,0.66,Organic
+568,Wheat,Clay Loam,0.66,NPK
+569,Sorghum,Black Soil,1.52,Urea
+570,Cinnamon,Clay,2.32,Organic
+571,Pigeon Pea,Clay Loam,8.05,PK
+572,Radish,Red Soil,5.87,NPK
+573,Groundnut,Clay Loam,7.0,PK
+574,Bitter Gourd,Alluvial,4.35,NPK
+575,Sunflower,Acidic Soil,6.55,Organic
+576,Broccoli,Red Soil,8.53,NPK
+577,Pea,Sandy Loam,9.78,PK
+578,Watermelon,Acidic Soil,2.68,Organic
+579,Sunflower,Clay Loam,0.94,NPK
+580,Muskmelon,Sandy,5.85,Organic
+581,Papaya,Acidic Soil,9.63,Organic
+582,Pumpkin,Alluvial,3.34,NPK
+583,Potato,Sandy,3.65,Organic
+584,Chickpea,Alluvial,5.26,PK
+585,Blackberry,Alluvial,4.65,Organic
+586,Peach,Sandy Loam,7.81,Organic
+587,Pumpkin,Laterite,0.78,NPK
+588,Spinach,Red Soil,2.67,NPK
+589,Pomegranate,Loamy,2.26,NK
+590,Pomegranate,Alluvial,7.84,Organic
+591,Lentil,Alluvial,1.28,PK
+592,Cinnamon,Loamy,3.51,Organic
+593,Apple,Clay Loam,4.72,NK
+594,Cardamom,Black Soil,1.33,NPK
+595,Turnip,Loamy,1.48,NPK
+596,Cabbage,Sandy Loam,6.18,NPK
+597,Potato,Acidic Soil,3.27,Organic
+598,Broccoli,Sandy,9.1,Organic
+599,Vanilla,Black Soil,7.01,NPK
+600,Millet,Clay Loam,3.05,NPK
+601,Coffee,Loamy,3.12,Organic
+602,Brinjal,Laterite,2.89,NPK
+603,Tomato,Sandy Loam,6.36,NPK
+604,Chickpea,Clay Loam,0.56,PK
+605,Pomegranate,Laterite,4.68,NK
+606,Chickpea,Clay Loam,3.55,PK
+607,Ginger,Red Soil,3.48,NPK
+608,Papaya,Clay Loam,7.48,NK
+609,Lentil,Laterite,4.07,PK
+610,Pumpkin,Laterite,1.58,NPK
+611,Cucumber,Sandy,0.76,Organic
+612,Grape,Red Soil,8.08,NK
+613,Bottle Gourd,Loamy,6.89,NPK
+614,Onion,Clay,2.9,NPK
+615,Rye,Loamy,1.2,Organic
+616,Sweet Potato,Sandy Loam,4.31,NPK
+617,Rubber,Sandy,0.85,Organic
+618,Wheat,Sandy Loam,6.56,Organic
+619,Lentil,Laterite,2.08,PK
+620,Radish,Laterite,9.67,NPK
+621,Banana,Alluvial,2.96,Organic
+622,Vanilla,Sandy,6.01,Organic
+623,Spinach,Laterite,4.22,NPK
+624,Turmeric,Black Soil,3.78,NK
+625,Okra,Loamy,9.25,NPK
+626,Chili,Laterite,3.46,NPK
+627,Grape,Sandy,5.09,Organic
+628,Soybean,Red Soil,3.53,PK
+629,Carrot,Acidic Soil,8.57,Organic
+630,Coffee,Clay,5.4,Organic
+631,Pea,Sandy,4.55,Organic
+632,Radish,Black Soil,2.27,NPK
+633,Pumpkin,Acidic Soil,7.51,Organic
+634,Spinach,Sandy Loam,4.58,Organic
+635,Grape,Clay Loam,7.65,NK
+636,Bottle Gourd,Sandy Loam,1.47,NPK
+637,Cucumber,Laterite,3.6,NPK
+638,Mango,Red Soil,5.51,NK
+639,Potato,Sandy Loam,4.23,NPK
+640,Pigeon Pea,Red Soil,6.36,PK
+641,Onion,Sandy Loam,6.11,NPK
+642,Papaya,Alluvial,2.77,Organic
+643,Plum,Black Soil,5.35,NPK
+644,Chickpea,Sandy Loam,4.15,PK
+645,Wheat,Black Soil,5.77,Urea
+646,Chickpea,Black Soil,3.49,PK
+647,Blackberry,Laterite,9.54,NK
+648,Garlic,Loamy,9.66,NPK
+649,Tomato,Loamy,7.0,NPK
+650,Soybean,Red Soil,2.09,PK
+651,Groundnut,Clay Loam,0.81,PK
+652,Mustard,Black Soil,7.92,NPK
+653,Tomato,Sandy,5.35,Organic
+654,Millet,Sandy,8.32,Organic
+655,Black Gram,Red Soil,5.69,PK
+656,Cardamom,Clay,3.33,Organic
+657,Spinach,Clay Loam,3.81,NPK
+658,Soybean,Alluvial,7.87,PK
+659,Pear,Sandy Loam,6.51,Organic
+660,Chickpea,Clay,8.23,PK
+661,Pear,Sandy,3.17,Organic
+662,Parsnip,Clay Loam,3.25,NPK
+663,Turnip,Alluvial,1.79,NPK
+664,Rice,Acidic Soil,9.93,Organic
+665,Cauliflower,Black Soil,2.87,NPK
+666,Lentil,Loamy,5.15,PK
+667,Millet,Loamy,4.06,Organic
+668,Cabbage,Loamy,5.4,NPK
+669,Plum,Red Soil,9.53,NK
+670,Apple,Alluvial,7.44,Organic
+671,Pigeon Pea,Alluvial,8.06,PK
+672,Rye,Clay,5.2,Urea
+673,Mustard,Laterite,5.7,Organic
+674,Tea,Laterite,8.99,Organic
+675,Black Gram,Alluvial,6.45,PK
+676,Barley,Alluvial,9.33,Urea
+677,Strawberry,Acidic Soil,9.92,Organic
+678,Cauliflower,Clay Loam,2.01,NPK
+679,Muskmelon,Alluvial,6.72,Organic
+680,Plum,Black Soil,0.99,NPK
+681,Guava,Loamy,6.73,NK
+682,Apple,Clay,5.03,Organic
+683,Groundnut,Sandy,6.96,PK
+684,Cashew,Loamy,7.09,NK
+685,Guava,Loamy,1.35,NK
+686,Cardamom,Laterite,3.99,Organic
+687,Pomegranate,Black Soil,6.59,NPK
+688,Bottle Gourd,Sandy,5.85,Organic
+689,Coffee,Red Soil,3.84,Organic
+690,Cinnamon,Loamy,6.35,Organic
+691,Green Gram,Alluvial,9.02,PK
+692,Cashew,Sandy Loam,7.44,Organic
+693,Rye,Laterite,8.02,Organic
+694,Broccoli,Clay,5.76,NPK
+695,Mustard,Acidic Soil,8.55,Organic
+696,Onion,Clay,5.42,NPK
+697,Pumpkin,Clay Loam,6.64,NPK
+698,Lemon,Red Soil,4.17,NK
+699,Brinjal,Sandy,8.94,PK
+700,Papaya,Black Soil,4.17,NPK
+701,Rubber,Laterite,5.69,Organic
+702,Sunflower,Alluvial,0.66,Organic
+703,Mango,Clay,0.88,Organic
+704,Pumpkin,Sandy,3.22,Organic
+705,Rubber,Loamy,7.17,Organic
+706,Wheat,Sandy,6.35,Organic
+707,Orange,Alluvial,5.36,Organic
+708,Cinnamon,Sandy,3.6,Organic
+709,Bottle Gourd,Clay Loam,7.14,NPK
+710,Lemon,Acidic Soil,2.82,Organic
+711,Carrot,Red Soil,6.32,NPK
+712,Cotton,Alluvial,0.62,Urea
+713,Banana,Black Soil,5.22,NPK
+714,Vanilla,Clay Loam,2.09,NPK
+715,Millet,Alluvial,7.83,PK
+716,Millet,Sandy,1.11,Organic
+717,Brinjal,Red Soil,4.82,NPK
+718,Tomato,Sandy Loam,2.09,NPK
+719,Cardamom,Sandy Loam,6.9,Organic
+720,Turnip,Acidic Soil,0.92,Organic
+721,Lentil,Acidic Soil,4.98,Organic
+722,Cinnamon,Black Soil,9.35,NPK
+723,Rubber,Clay,3.56,Organic
+724,Papaya,Clay Loam,8.35,NK
+725,Cashew,Sandy,6.9,Organic
+726,Groundnut,Sandy,9.82,Organic
+727,Bottle Gourd,Red Soil,8.73,NPK
+728,Orange,Laterite,1.32,NK
+729,Plum,Clay,3.27,Organic
+730,Lentil,Red Soil,4.0,PK
+731,Ginger,Sandy,7.72,Organic
+732,Apple,Loamy,0.73,NK
+733,Banana,Laterite,0.51,NK
+734,Orange,Alluvial,2.45,Organic
+735,Rubber,Red Soil,9.63,Organic
+736,Chili,Clay Loam,1.38,NPK
+737,Vanilla,Loamy,7.16,Organic
+738,Broccoli,Sandy Loam,1.41,NPK
+739,Pumpkin,Alluvial,6.12,NPK
+740,Cauliflower,Clay,3.27,NPK
+741,Pumpkin,Laterite,3.52,NPK
+742,Brinjal,Clay,1.79,NPK
+743,Cardamom,Black Soil,1.5,NPK
+744,Papaya,Loamy,1.65,NK
+745,Grape,Red Soil,3.43,NK
+746,Cashew,Alluvial,2.0,Organic
+747,Black Gram,Clay,8.44,PK
+748,Cabbage,Clay,9.7,NPK
+749,Blackberry,Clay Loam,2.97,NK
+750,Beetroot,Loamy,8.62,NPK
+751,Lentil,Alluvial,4.89,PK
+752,Chickpea,Alluvial,0.61,PK
+753,Groundnut,Black Soil,2.38,PK
+754,Broccoli,Sandy Loam,6.07,NPK
+755,Brinjal,Acidic Soil,9.97,Organic
+756,Soybean,Black Soil,1.37,PK
+757,Pea,Alluvial,0.91,PK
+758,Coffee,Sandy Loam,4.61,Organic
+759,Tomato,Acidic Soil,4.14,Organic
+760,Pigeon Pea,Clay,9.13,PK
+761,Spinach,Black Soil,0.83,NPK
+762,Lentil,Clay Loam,5.24,PK
+763,Sweet Potato,Acidic Soil,1.33,Organic
+764,Rubber,Clay,6.61,Organic
+765,Lentil,Sandy,8.05,Organic
+766,Pigeon Pea,Red Soil,5.67,PK
+767,Turmeric,Laterite,4.19,NPK
+768,Papaya,Sandy Loam,2.58,Organic
+769,Muskmelon,Acidic Soil,8.18,Organic
+770,Pigeon Pea,Sandy Loam,10.0,PK
+771,Capsicum,Clay,6.74,NPK
+772,Blueberry,Clay,5.97,Organic
+773,Potato,Laterite,9.38,NPK
+774,Cotton,Black Soil,2.75,Urea
+775,Pigeon Pea,Sandy Loam,0.77,PK
+776,Chili,Sandy Loam,9.51,NPK
+777,Tomato,Sandy,3.44,Organic
+778,Cabbage,Acidic Soil,2.71,Organic
+779,Watermelon,Red Soil,0.51,NK
+780,Ginger,Black Soil,3.74,NPK
+781,Parsnip,Acidic Soil,0.71,Organic
+782,Chili,Alluvial,8.54,NPK
+783,Brinjal,Laterite,7.19,NPK
+784,Capsicum,Laterite,3.37,NPK
+785,Coconut,Loamy,8.02,NK
+786,Papaya,Black Soil,7.22,NPK
+787,Pigeon Pea,Clay,6.82,PK
+788,Pomegranate,Clay Loam,7.47,NK
+789,Cotton,Acidic Soil,9.51,Organic
+790,Pumpkin,Sandy Loam,0.81,NPK
+791,Groundnut,Sandy Loam,1.49,PK
+792,Pea,Alluvial,2.76,PK
+793,Coffee,Alluvial,8.31,Organic
+794,Pea,Red Soil,0.61,PK
+795,Bottle Gourd,Laterite,2.94,NPK
+796,Apple,Acidic Soil,4.17,Organic
+797,Coffee,Loamy,5.18,Organic
+798,Pomegranate,Alluvial,8.37,Organic
+799,Groundnut,Black Soil,4.79,PK
+800,Bitter Gourd,Clay Loam,0.69,NPK
+801,Cardamom,Alluvial,3.75,Organic
+802,Coconut,Alluvial,5.7,Organic
+803,Cabbage,Laterite,6.14,NPK
+804,Sweet Potato,Acidic Soil,4.6,Organic
+805,Sorghum,Black Soil,1.01,Urea
+806,Garlic,Loamy,7.12,NPK
+807,Mango,Clay Loam,3.33,NK
+808,Pumpkin,Sandy Loam,5.72,NPK
+809,Blackberry,Laterite,0.54,NK
+810,Sweet Potato,Clay,1.42,NPK
+811,Okra,Alluvial,5.0,NPK
+812,Pumpkin,Red Soil,5.15,NPK
+813,Cabbage,Sandy,4.18,Organic
+814,Pomegranate,Laterite,2.27,NK
+815,Soybean,Red Soil,3.0,PK
+816,Blueberry,Black Soil,7.65,NPK
+817,Broccoli,Laterite,8.18,NPK
+818,Guava,Sandy,1.08,Organic
+819,Vanilla,Loamy,9.67,Organic
+820,Sunflower,Sandy Loam,8.88,Organic
+821,Broccoli,Loamy,9.08,NPK
+822,Turmeric,Sandy Loam,9.05,NPK
+823,Chili,Alluvial,9.52,NPK
+824,Coffee,Clay,8.18,Organic
+825,Rye,Alluvial,9.89,Urea
+826,Chili,Sandy Loam,2.95,NPK
+827,Bottle Gourd,Alluvial,4.19,NPK
+828,Parsnip,Clay Loam,5.44,NPK
+829,Banana,Sandy Loam,6.08,Organic
+830,Carrot,Loamy,1.92,NPK
+831,Capsicum,Alluvial,5.85,NPK
+832,Mustard,Sandy,8.86,Organic
+833,Mango,Loamy,6.72,NK
+834,Sunflower,Acidic Soil,2.14,Organic
+835,Radish,Acidic Soil,4.26,Organic
+836,Lemon,Acidic Soil,7.58,Organic
+837,Plum,Acidic Soil,3.71,Organic
+838,Orange,Clay Loam,8.51,NK
+839,Capsicum,Clay,1.78,NPK
+840,Soybean,Laterite,3.06,PK
+841,Cabbage,Clay,4.7,NPK
+842,Rice,Red Soil,7.72,Organic
+843,Blueberry,Sandy,8.02,Organic
+844,Turmeric,Loamy,1.79,NPK
+845,Beetroot,Black Soil,2.33,NPK
+846,Blueberry,Clay,0.81,Organic
+847,Pineapple,Clay,3.1,Organic
+848,Turmeric,Loamy,6.54,NPK
+849,Beetroot,Clay,4.04,NPK
+850,Cotton,Red Soil,6.08,Organic
+851,Coconut,Clay Loam,7.62,NK
+852,Mustard,Acidic Soil,4.17,Organic
+853,Green Gram,Clay,6.65,PK
+854,Millet,Loamy,5.38,Organic
+855,Banana,Red Soil,9.16,NK
+856,Banana,Clay,2.9,Organic
+857,Orange,Clay Loam,4.53,NK
+858,Pear,Red Soil,2.89,NK
+859,Vanilla,Sandy Loam,4.27,Organic
+860,Turnip,Laterite,5.83,NPK
+861,Mustard,Clay Loam,7.0,NPK
+862,Peach,Clay Loam,6.59,NK
+863,Mango,Clay Loam,2.29,NK
+864,Lemon,Acidic Soil,8.15,Organic
+865,Radish,Laterite,6.97,NPK
+866,Tomato,Clay Loam,2.96,NPK
+867,Potato,Acidic Soil,6.04,Organic
+868,Garlic,Laterite,7.4,NPK
+869,Wheat,Red Soil,9.11,Organic
+870,Turmeric,Clay Loam,8.53,NPK
+871,Cucumber,Clay Loam,1.43,NPK
+872,Mango,Sandy,7.75,Organic
+873,Pea,Alluvial,2.61,PK
+874,Orange,Loamy,7.99,NK
+875,Mango,Sandy Loam,3.29,Organic
+876,Sunflower,Acidic Soil,8.73,Organic
+877,Brinjal,Red Soil,8.95,NPK
+878,Pomegranate,Sandy,3.33,Organic
+879,Cinnamon,Black Soil,9.93,NPK
+880,Strawberry,Black Soil,3.51,NPK
+881,Broccoli,Red Soil,3.66,NPK
+882,Papaya,Acidic Soil,0.54,Organic
+883,Coffee,Sandy Loam,7.76,Organic
+884,Cabbage,Black Soil,6.34,NPK
+885,Radish,Loamy,9.67,NPK
+886,Bitter Gourd,Sandy,2.39,Organic
+887,Banana,Laterite,7.69,NK
+888,Barley,Acidic Soil,6.45,Organic
+889,Pear,Clay Loam,1.72,NK
+890,Orange,Black Soil,1.12,NPK
+891,Okra,Red Soil,7.41,NPK
+892,Peach,Loamy,8.94,NK
+893,Peach,Red Soil,3.91,NK
+894,Radish,Acidic Soil,2.67,Organic
+895,Cauliflower,Clay,7.47,NPK
+896,Coffee,Alluvial,3.98,Organic
+897,Bitter Gourd,Loamy,8.83,NPK
+898,Wheat,Sandy Loam,0.96,Organic
+899,Cardamom,Acidic Soil,0.96,Organic
+900,Soybean,Loamy,1.67,PK
+901,Cinnamon,Clay,7.1,Organic
+902,Onion,Loamy,6.79,NPK
+903,Millet,Sandy Loam,6.25,Organic
+904,Cardamom,Sandy,7.33,Organic
+905,Carrot,Alluvial,5.23,NPK
+906,Mango,Sandy,9.74,Organic
+907,Rice,Clay Loam,2.02,NPK
+908,Grape,Red Soil,3.64,NPK
+909,Carrot,Sandy Loam,6.86,NPK
+910,Cabbage,Sandy,1.21,Organic
+911,Maize,Clay,4.84,Urea
+912,Mango,Red Soil,0.98,NK
+913,Black Gram,Clay Loam,3.92,PK
+914,Rye,Alluvial,1.4,Urea
+915,Black Gram,Acidic Soil,8.59,Organic
+916,Coffee,Laterite,3.9,Organic
+917,Millet,Alluvial,4.04,Urea
+918,Carrot,Loamy,4.3,NPK
+919,Potato,Red Soil,8.1,NPK
+920,Coffee,Alluvial,1.76,Organic
+921,Coconut,Alluvial,4.45,Organic
+922,Soybean,Black Soil,6.31,PK
+923,Beetroot,Black Soil,5.09,NPK
+924,Rice,Red Soil,0.94,Organic
+925,Papaya,Acidic Soil,7.19,Organic
+926,Groundnut,Laterite,5.43,PK
+927,Capsicum,Loamy,6.79,NPK
+928,Pear,Loamy,1.91,NK
+929,Blackberry,Acidic Soil,6.61,Organic
+930,Sunflower,Red Soil,8.76,Organic
+931,Tea,Laterite,2.79,Organic
+932,Blackberry,Sandy,2.62,Organic
+933,Radish,Clay,1.25,NPK
+934,Spinach,Alluvial,8.64,NPK
+935,Cashew,Red Soil,7.58,Urea
+936,Rice,Acidic Soil,5.79,NK
+937,Onion,Sandy,5.84,Organic
+938,Strawberry,Laterite,3.95,NK
+939,Groundnut,Red Soil,3.65,PK
+940,Sunflower,Laterite,7.3,Organic
+941,Groundnut,Acidic Soil,3.74,Organic
+942,Okra,Sandy,5.46,Organic
+943,Black Gram,Black Soil,5.18,PK
+944,Rice,Alluvial,2.92,Urea
+945,Cashew,Loamy,2.55,NK
+946,Garlic,Laterite,1.52,NPK
+947,Cashew,Red Soil,4.85,NK
+948,Turmeric,Black Soil,9.66,NK
+949,Sorghum,Sandy Loam,5.09,Organic
+950,Cotton,Sandy Loam,2.15,Organic
+951,Cardamom,Loamy,6.75,Organic
+952,Parsnip,Sandy,8.87,Organic
+953,Lentil,Clay Loam,4.28,PK
+954,Okra,Red Soil,8.15,NPK
+955,Turnip,Clay Loam,8.51,NPK
+956,Papaya,Sandy,6.51,Organic
+957,Okra,Laterite,9.25,NPK
+958,Cotton,Sandy,5.65,Organic
+959,Carrot,Laterite,5.84,NPK
+960,Rubber,Sandy,3.22,Organic
+961,Banana,Sandy,1.51,Organic
+962,Blackberry,Acidic Soil,2.4,Organic
+963,Coconut,Clay Loam,6.99,NK
+964,Blueberry,Clay Loam,2.44,NK
+965,Pigeon Pea,Red Soil,1.47,PK
+966,Groundnut,Sandy,4.19,Organic
+967,Mustard,Acidic Soil,9.3,Organic
+968,Papaya,Sandy,1.01,Organic
+969,Ginger,Sandy Loam,8.75,NPK
+970,Soybean,Clay,9.16,PK
+971,Plum,Sandy Loam,5.69,Organic
+972,Garlic,Clay Loam,4.76,NPK
+973,Brinjal,Black Soil,9.64,NPK
+974,Cashew,Loamy,0.89,NK
+975,Mango,Black Soil,2.03,NPK
+976,Apple,Laterite,4.93,NK
+977,Black Gram,Black Soil,9.32,PK
+978,Onion,Red Soil,8.0,NPK
+979,Brinjal,Laterite,5.49,NPK
+980,Vanilla,Alluvial,7.97,Organic
+981,Wheat,Loamy,1.37,Organic
+982,Green Gram,Laterite,3.65,PK
+983,Watermelon,Red Soil,9.97,NK
+984,Banana,Alluvial,6.85,Organic
+985,Lentil,Acidic Soil,6.98,Organic
+986,Carrot,Loamy,2.94,NPK
+987,Beetroot,Sandy,8.31,Organic
+988,Turnip,Red Soil,5.12,NPK
+989,Garlic,Laterite,5.38,NPK
+990,Coffee,Sandy,5.57,Organic
+991,Grape,Clay,8.72,Organic
+992,Cardamom,Clay,5.61,Organic
+993,Sorghum,Alluvial,7.6,Urea
+994,Strawberry,Laterite,0.86,NK
+995,Cotton,Clay Loam,5.8,NPK
+996,Guava,Clay Loam,4.37,NK
+997,Radish,Loamy,3.51,NPK
+998,Cashew,Sandy,0.56,Organic
+999,Bottle Gourd,Sandy Loam,0.93,NPK
+1000,Pigeon Pea,Sandy,1.51,Organic
+1001,Onion,Sandy Loam,1.32,NPK
+1002,Soybean,Loamy,4.25,PK
+1003,Sunflower,Black Soil,5.57,NPK
+1004,Pumpkin,Sandy,3.3,Organic
+1005,Onion,Laterite,9.6,Organic
+1006,Cashew,Acidic Soil,0.55,Organic
+1007,Wheat,Sandy,9.5,Organic
+1008,Pear,Clay,4.42,Organic
+1009,Turnip,Black Soil,2.03,NPK
+1010,Maize,Clay,1.59,Urea
+1011,Blackberry,Sandy,4.88,Organic
+1012,Okra,Alluvial,2.88,NPK
+1013,Tea,Laterite,3.89,Organic
+1014,Lemon,Alluvial,3.21,Organic
+1015,Garlic,Laterite,5.12,NPK
+1016,Orange,Sandy Loam,1.95,Organic
+1017,Papaya,Loamy,2.1,NK
+1018,Groundnut,Loamy,3.13,PK
+1019,Pea,Red Soil,4.9,PK
+1020,Orange,Red Soil,5.74,NK
+1021,Broccoli,Clay Loam,8.66,NPK
+1022,Wheat,Clay,3.0,Urea
+1023,Brinjal,Alluvial,8.97,NPK
+1024,Beetroot,Sandy Loam,6.0,NPK
+1025,Green Gram,Acidic Soil,5.74,Organic
+1026,Sunflower,Black Soil,3.98,NPK
+1027,Okra,Black Soil,4.91,NPK
+1028,Pumpkin,Laterite,5.27,NPK
+1029,Coffee,Sandy,1.83,Organic
+1030,Chili,Red Soil,9.42,NPK
+1031,Tea,Clay,1.1,Organic
+1032,Black Gram,Clay,5.42,PK
+1033,Potato,Red Soil,9.22,NPK
+1034,Black Gram,Laterite,1.48,PK
+1035,Muskmelon,Clay Loam,6.0,NPK
+1036,Pomegranate,Loamy,3.97,NK
+1037,Brinjal,Sandy,2.89,Organic
+1038,Groundnut,Sandy,4.36,Organic
+1039,Pear,Red Soil,8.03,NK
+1040,Apple,Sandy,8.88,Organic
+1041,Guava,Alluvial,5.39,Organic
+1042,Cinnamon,Black Soil,1.99,NPK
+1043,Cashew,Clay,4.44,Organic
+1044,Carrot,Red Soil,6.91,NPK
+1045,Coconut,Loamy,0.71,NK
+1046,Coconut,Black Soil,6.48,NPK
+1047,Chili,Acidic Soil,2.08,Organic
+1048,Vanilla,Loamy,6.19,Organic
+1049,Barley,Clay Loam,9.5,NPK
+1050,Sunflower,Red Soil,2.12,Organic
+1051,Chili,Sandy Loam,8.29,NPK
+1052,Turnip,Clay Loam,2.09,NPK
+1053,Strawberry,Sandy Loam,6.11,Organic
+1054,Potato,Black Soil,1.53,NPK
+1055,Turmeric,Loamy,8.35,NPK
+1056,Cotton,Red Soil,9.07,Organic
+1057,Wheat,Sandy,7.65,Organic
+1058,Cauliflower,Sandy Loam,5.62,Urea
+1059,Vanilla,Loamy,4.02,Organic
+1060,Watermelon,Loamy,2.68,NK
+1061,Pomegranate,Laterite,6.1,NK
+1062,Capsicum,Loamy,1.77,NPK
+1063,Guava,Alluvial,3.19,Organic
+1064,Rice,Clay Loam,2.3,NPK
+1065,Apple,Sandy Loam,5.46,Organic
+1066,Pomegranate,Clay,7.03,Organic
+1067,Pineapple,Alluvial,1.97,Organic
+1068,Maize,Clay Loam,8.62,NPK
+1069,Pineapple,Sandy Loam,3.12,Organic
+1070,Grape,Loamy,5.74,NK
+1071,Cotton,Laterite,5.81,Organic
+1072,Orange,Sandy Loam,3.77,Organic
+1073,Chickpea,Alluvial,7.6,PK
+1074,Coconut,Alluvial,2.54,Organic
+1075,Peach,Sandy,6.33,Organic
+1076,Blackberry,Black Soil,4.2,NPK
+1077,Cabbage,Black Soil,4.98,NPK
+1078,Cabbage,Alluvial,3.0,NPK
+1079,Bitter Gourd,Loamy,9.34,NPK
+1080,Vanilla,Clay Loam,7.26,NPK
+1081,Cotton,Red Soil,4.67,Organic
+1082,Vanilla,Clay Loam,2.35,NPK
+1083,Turnip,Sandy,7.14,Organic
+1084,Bitter Gourd,Laterite,2.77,Organic
+1085,Cabbage,Clay Loam,7.91,NPK
+1086,Pumpkin,Loamy,6.07,NPK
+1087,Bottle Gourd,Alluvial,5.72,NPK
+1088,Pear,Laterite,9.65,NK
+1089,Garlic,Red Soil,9.33,NPK
+1090,Mango,Black Soil,4.37,NPK
+1091,Brinjal,Sandy,3.3,Organic
+1092,Turnip,Clay Loam,8.82,NPK
+1093,Maize,Red Soil,9.68,Organic
+1094,Lentil,Laterite,9.63,PK
+1095,Strawberry,Sandy Loam,8.69,Organic
+1096,Mango,Alluvial,4.14,Organic
+1097,Groundnut,Clay,8.1,PK
+1098,Pigeon Pea,Sandy,5.59,Organic
+1099,Mango,Clay,3.23,Organic
+1100,Peach,Alluvial,5.77,Organic
+1101,Papaya,Laterite,2.58,NK
+1102,Cucumber,Clay,5.24,NPK
+1103,Lemon,Clay Loam,2.46,NK
+1104,Lentil,Sandy Loam,3.88,PK
+1105,Cashew,Alluvial,6.92,Organic
+1106,Apple,Sandy,9.6,Organic
+1107,Plum,Sandy Loam,3.5,Organic
+1108,Muskmelon,Red Soil,2.24,Organic
+1109,Turnip,Clay Loam,4.28,NPK
+1110,Cauliflower,Acidic Soil,5.49,Organic
+1111,Bitter Gourd,Sandy,3.8,Organic
+1112,Cotton,Red Soil,9.78,Organic
+1113,Strawberry,Laterite,7.05,Organic
+1114,Pomegranate,Sandy Loam,1.46,Organic
+1115,Mango,Black Soil,5.71,NPK
+1116,Sunflower,Sandy Loam,3.76,Organic
+1117,Rye,Clay,4.48,Urea
+1118,Pineapple,Loamy,3.16,NK
+1119,Cauliflower,Sandy Loam,7.02,NPK
+1120,Millet,Clay,5.78,Urea
+1121,Ginger,Black Soil,8.1,NPK
+1122,Sunflower,Acidic Soil,2.18,Organic
+1123,Vanilla,Sandy,7.35,Organic
+1124,Onion,Clay Loam,5.84,NPK
+1125,Pumpkin,Alluvial,7.06,NPK
+1126,Maize,Red Soil,8.47,Organic
+1127,Pea,Clay Loam,3.93,PK
+1128,Maize,Laterite,0.69,Organic
+1129,Ginger,Sandy Loam,5.97,NPK
+1130,Cotton,Clay Loam,3.87,NPK
+1131,Tea,Red Soil,8.95,Organic
+1132,Mustard,Red Soil,6.5,Organic
+1133,Coffee,Laterite,4.51,Organic
+1134,Radish,Alluvial,1.25,NPK
+1135,Papaya,Laterite,6.7,NK
+1136,Pumpkin,Clay Loam,8.93,NPK
+1137,Pineapple,Sandy Loam,5.45,Organic
+1138,Coffee,Black Soil,8.62,NPK
+1139,Lemon,Clay Loam,9.43,NK
+1140,Broccoli,Clay,2.09,NPK
+1141,Bottle Gourd,Red Soil,5.71,Urea
+1142,Watermelon,Alluvial,1.49,Organic
+1143,Broccoli,Loamy,3.44,NPK
+1144,Mustard,Red Soil,6.45,Organic
+1145,Coffee,Acidic Soil,0.83,Organic
+1146,Parsnip,Red Soil,4.94,NPK
+1147,Millet,Sandy,4.73,Organic
+1148,Cotton,Sandy Loam,6.18,Organic
+1149,Sorghum,Sandy,6.58,Organic
+1150,Pear,Red Soil,5.63,NK
+1151,Soybean,Clay Loam,3.97,PK
+1152,Onion,Acidic Soil,0.5,Organic
+1153,Chickpea,Laterite,3.22,PK
+1154,Tea,Red Soil,3.35,Organic
+1155,Okra,Sandy Loam,2.7,PK
+1156,Garlic,Loamy,8.88,NPK
+1157,Lentil,Black Soil,7.29,PK
+1158,Pomegranate,Clay,3.0,Organic
+1159,Lemon,Sandy,7.76,Organic
+1160,Millet,Clay Loam,6.66,NPK
+1161,Millet,Loamy,2.29,Organic
+1162,Chickpea,Clay Loam,1.55,PK
+1163,Spinach,Clay Loam,7.15,NPK
+1164,Parsnip,Acidic Soil,1.95,Organic
+1165,Barley,Black Soil,9.74,Urea
+1166,Cauliflower,Red Soil,7.41,NPK
+1167,Cinnamon,Acidic Soil,5.19,Organic
+1168,Orange,Red Soil,9.98,NK
+1169,Bitter Gourd,Laterite,1.26,NPK
+1170,Chili,Acidic Soil,3.03,Organic
+1171,Sunflower,Black Soil,2.33,NPK
+1172,Pomegranate,Acidic Soil,1.66,Organic
+1173,Lentil,Loamy,7.83,PK
+1174,Bitter Gourd,Clay,4.88,NPK
+1175,Vanilla,Clay,4.99,Organic
+1176,Orange,Laterite,2.01,NK
+1177,Vanilla,Alluvial,2.91,Organic
+1178,Ginger,Laterite,8.93,NPK
+1179,Green Gram,Alluvial,2.74,PK
+1180,Banana,Black Soil,8.05,NPK
+1181,Pumpkin,Clay,0.58,NPK
+1182,Sunflower,Sandy Loam,1.97,Organic
+1183,Lentil,Black Soil,5.25,PK
+1184,Peach,Acidic Soil,1.07,Organic
+1185,Wheat,Alluvial,1.7,Urea
+1186,Pear,Red Soil,7.47,Urea
+1187,Pigeon Pea,Black Soil,2.88,PK
+1188,Soybean,Sandy,3.3,Organic
+1189,Garlic,Sandy Loam,2.27,NPK
+1190,Sugarcane,Clay Loam,8.74,NPK
+1191,Coconut,Alluvial,5.55,Organic
+1192,Mango,Sandy,3.99,Urea
+1193,Cucumber,Acidic Soil,6.39,Organic
+1194,Lemon,Laterite,7.35,NK
+1195,Wheat,Loamy,2.3,Organic
+1196,Cinnamon,Sandy Loam,3.19,Organic
+1197,Parsnip,Alluvial,1.41,NPK
+1198,Black Gram,Black Soil,2.2,PK
+1199,Cardamom,Red Soil,2.32,Organic
+1200,Potato,Red Soil,5.5,NPK
+1201,Maize,Acidic Soil,3.98,Organic
+1202,Brinjal,Acidic Soil,9.34,Organic
+1203,Tea,Alluvial,4.95,Organic
+1204,Pineapple,Sandy,7.56,Organic
+1205,Plum,Acidic Soil,8.32,Organic
+1206,Black Gram,Alluvial,8.43,PK
+1207,Green Gram,Sandy,1.42,Organic
+1208,Wheat,Loamy,2.3,Organic
+1209,Lentil,Sandy Loam,6.44,PK
+1210,Rubber,Alluvial,7.78,Organic
+1211,Strawberry,Loamy,8.89,NK
+1212,Cucumber,Sandy,4.31,Organic
+1213,Coconut,Sandy,9.99,Organic
+1214,Pigeon Pea,Laterite,5.73,PK
+1215,Plum,Loamy,7.76,NK
+1216,Parsnip,Sandy Loam,2.79,NPK
+1217,Pomegranate,Sandy,9.3,Organic
+1218,Spinach,Red Soil,9.62,NK
+1219,Mustard,Sandy Loam,0.65,Organic
+1220,Onion,Acidic Soil,3.35,Organic
+1221,Papaya,Acidic Soil,7.83,Organic
+1222,Muskmelon,Sandy,5.36,Organic
+1223,Cinnamon,Alluvial,0.86,Organic
+1224,Chickpea,Clay Loam,3.99,PK
+1225,Guava,Clay Loam,8.21,NK
+1226,Radish,Sandy Loam,9.22,NPK
+1227,Parsnip,Red Soil,2.14,NPK
+1228,Capsicum,Sandy Loam,6.6,NPK
+1229,Pomegranate,Alluvial,7.91,Organic
+1230,Pea,Laterite,8.86,PK
+1231,Cashew,Clay,7.6,Organic
+1232,Banana,Loamy,1.01,NK
+1233,Papaya,Sandy,5.87,Organic
+1234,Groundnut,Black Soil,0.98,PK
+1235,Pumpkin,Red Soil,7.65,NPK
+1236,Cabbage,Clay,4.6,NPK
+1237,Chili,Black Soil,3.69,NPK
+1238,Blackberry,Sandy,4.29,Organic
+1239,Turmeric,Loamy,7.85,NPK
+1240,Chickpea,Red Soil,5.81,PK
+1241,Ginger,Sandy,6.35,Organic
+1242,Lentil,Clay,1.18,PK
+1243,Parsnip,Sandy Loam,1.35,NPK
+1244,Rye,Laterite,3.81,Organic
+1245,Beetroot,Clay Loam,2.11,NPK
+1246,Soybean,Sandy Loam,1.89,PK
+1247,Guava,Clay,7.01,Organic
+1248,Broccoli,Alluvial,7.53,NPK
+1249,Chili,Clay Loam,0.63,NPK
+1250,Carrot,Clay Loam,4.78,Organic
+1251,Wheat,Clay,2.44,Urea
+1252,Mango,Sandy,5.09,Organic
+1253,Chili,Acidic Soil,4.08,Organic
+1254,Watermelon,Acidic Soil,2.93,Organic
+1255,Ginger,Sandy Loam,3.08,NPK
+1256,Banana,Alluvial,4.19,Organic
+1257,Pineapple,Alluvial,0.68,Organic
+1258,Potato,Clay,9.81,NPK
+1259,Capsicum,Laterite,5.1,NPK
+1260,Cabbage,Black Soil,2.39,NPK
+1261,Barley,Acidic Soil,2.85,Organic
+1262,Pea,Red Soil,4.24,PK
+1263,Pear,Laterite,3.88,NK
+1264,Turmeric,Clay Loam,8.21,NPK
+1265,Potato,Acidic Soil,9.47,Organic
+1266,Groundnut,Black Soil,3.75,PK
+1267,Chickpea,Alluvial,7.43,PK
+1268,Guava,Loamy,2.78,NK
+1269,Orange,Sandy Loam,3.63,Organic
+1270,Grape,Black Soil,6.02,NPK
+1271,Ginger,Black Soil,3.44,NPK
+1272,Watermelon,Black Soil,4.59,NPK
+1273,Chili,Sandy Loam,9.21,NPK
+1274,Wheat,Alluvial,2.25,Urea
+1275,Chili,Acidic Soil,7.77,Organic
+1276,Rice,Loamy,3.38,Organic
+1277,Muskmelon,Black Soil,7.9,NPK
+1278,Cucumber,Acidic Soil,7.74,Organic
+1279,Millet,Sandy Loam,5.89,Organic
+1280,Guava,Clay,7.03,Organic
+1281,Sweet Potato,Black Soil,5.27,NPK
+1282,Plum,Black Soil,8.6,NPK
+1283,Chickpea,Black Soil,2.34,PK
+1284,Banana,Clay Loam,9.53,NK
+1285,Ginger,Clay,1.13,NPK
+1286,Soybean,Sandy Loam,5.15,PK
+1287,Strawberry,Clay,4.56,Organic
+1288,Pomegranate,Laterite,4.24,NK
+1289,Wheat,Sandy,6.59,Organic
+1290,Bitter Gourd,Sandy,1.54,Organic
+1291,Black Gram,Clay,5.43,PK
+1292,Black Gram,Sandy,4.18,Organic
+1293,Blackberry,Clay,3.27,Organic
+1294,Onion,Clay Loam,4.88,NPK
+1295,Blackberry,Sandy,9.08,Organic
+1296,Spinach,Alluvial,7.37,NPK
+1297,Chickpea,Loamy,4.43,PK
+1298,Cotton,Red Soil,6.11,Organic
+1299,Ginger,Red Soil,1.36,NPK
+1300,Coconut,Alluvial,1.37,Organic
+1301,Pineapple,Alluvial,5.48,Organic
+1302,Turnip,Sandy Loam,9.52,NPK
+1303,Pomegranate,Acidic Soil,7.8,Organic
+1304,Cinnamon,Black Soil,8.75,NPK
+1305,Blackberry,Loamy,3.43,NK
+1306,Spinach,Clay Loam,6.45,NPK
+1307,Cauliflower,Clay,0.53,NPK
+1308,Banana,Red Soil,5.23,NK
+1309,Apple,Sandy Loam,8.89,Organic
+1310,Sunflower,Red Soil,4.4,Organic
+1311,Apple,Clay,8.88,Organic
+1312,Grape,Acidic Soil,2.26,Organic
+1313,Pear,Acidic Soil,1.88,Organic
+1314,Onion,Laterite,9.24,NPK
+1315,Rubber,Black Soil,2.03,NPK
+1316,Cotton,Red Soil,7.62,Organic
+1317,Bitter Gourd,Alluvial,7.8,NPK
+1318,Pomegranate,Alluvial,7.71,Organic
+1319,Bottle Gourd,Clay Loam,4.97,NPK
+1320,Muskmelon,Laterite,5.51,Organic
+1321,Grape,Sandy Loam,1.05,Organic
+1322,Watermelon,Alluvial,5.09,Organic
+1323,Mustard,Loamy,6.28,Organic
+1324,Watermelon,Sandy Loam,9.95,Organic
+1325,Cauliflower,Sandy Loam,5.85,NPK
+1326,Tomato,Red Soil,8.18,NPK
+1327,Guava,Clay Loam,9.8,NPK
+1328,Sugarcane,Alluvial,7.51,Urea
+1329,Rubber,Loamy,0.93,Organic
+1330,Green Gram,Acidic Soil,6.59,Organic
+1331,Maize,Alluvial,3.42,Urea
+1332,Parsnip,Acidic Soil,1.58,Organic
+1333,Pumpkin,Sandy Loam,6.35,Organic
+1334,Garlic,Laterite,8.42,NPK
+1335,Sweet Potato,Red Soil,8.07,NPK
+1336,Sweet Potato,Black Soil,6.46,NPK
+1337,Wheat,Laterite,4.89,Organic
+1338,Blueberry,Sandy,3.34,Organic
+1339,Papaya,Sandy,5.59,Organic
+1340,Pea,Laterite,1.13,PK
+1341,Beetroot,Laterite,9.84,NPK
+1342,Coffee,Sandy Loam,6.25,Organic
+1343,Carrot,Clay Loam,7.2,NPK
+1344,Bitter Gourd,Clay Loam,4.43,NPK
+1345,Lemon,Laterite,4.79,NK
+1346,Green Gram,Sandy,3.37,Organic
+1347,Bitter Gourd,Clay,9.18,NPK
+1348,Beetroot,Red Soil,9.1,NPK
+1349,Peach,Red Soil,7.46,NK
+1350,Parsnip,Black Soil,7.81,NPK
+1351,Vanilla,Black Soil,2.45,NPK
+1352,Potato,Sandy,1.6,Organic
+1353,Black Gram,Sandy Loam,8.78,PK
+1354,Black Gram,Alluvial,5.45,PK
+1355,Orange,Acidic Soil,5.99,Organic
+1356,Grape,Laterite,2.41,NK
+1357,Wheat,Laterite,7.84,Organic
+1358,Millet,Black Soil,2.0,Urea
+1359,Turnip,Alluvial,2.46,NPK
+1360,Papaya,Clay Loam,1.84,NK
+1361,Mustard,Sandy Loam,2.83,Organic
+1362,Peach,Sandy,4.71,Organic
+1363,Sunflower,Acidic Soil,1.51,Organic
+1364,Rye,Loamy,2.2,Organic
+1365,Spinach,Sandy Loam,3.88,NPK
+1366,Ginger,Sandy,1.25,Organic
+1367,Sugarcane,Sandy Loam,1.75,Organic
+1368,Sugarcane,Alluvial,4.83,Urea
+1369,Sugarcane,Red Soil,2.7,Organic
+1370,Mango,Laterite,4.22,NK
+1371,Pea,Laterite,4.81,PK
+1372,Sunflower,Alluvial,3.84,Organic
+1373,Coffee,Clay Loam,7.8,NPK
+1374,Cauliflower,Sandy,1.48,Organic
+1375,Cardamom,Laterite,5.78,Organic
+1376,Onion,Sandy,4.88,Organic
+1377,Lemon,Sandy Loam,2.82,Organic
+1378,Sweet Potato,Loamy,1.13,NPK
+1379,Sorghum,Loamy,5.89,Organic
+1380,Lemon,Black Soil,6.79,NPK
+1381,Tea,Alluvial,6.13,Organic
+1382,Capsicum,Red Soil,2.17,NPK
+1383,Bottle Gourd,Sandy Loam,1.53,NPK
+1384,Pomegranate,Laterite,5.2,NK
+1385,Cabbage,Clay,8.26,NPK
+1386,Apple,Black Soil,6.78,NPK
+1387,Okra,Loamy,6.35,NPK
+1388,Grape,Laterite,3.35,NK
+1389,Onion,Loamy,7.32,NPK
+1390,Cabbage,Sandy Loam,0.58,NPK
+1391,Radish,Black Soil,8.6,NPK
+1392,Blackberry,Acidic Soil,7.18,Organic
+1393,Pigeon Pea,Alluvial,8.68,PK
+1394,Lemon,Loamy,7.17,NK
+1395,Papaya,Loamy,4.36,NK
+1396,Green Gram,Black Soil,5.01,PK
+1397,Potato,Laterite,8.48,NPK
+1398,Cauliflower,Black Soil,0.61,NPK
+1399,Chili,Red Soil,6.75,NPK
+1400,Chickpea,Alluvial,1.8,PK
+1401,Strawberry,Sandy Loam,9.34,Organic
+1402,Strawberry,Sandy,4.53,Organic
+1403,Potato,Laterite,2.64,NPK
+1404,Apple,Sandy Loam,5.23,Organic
+1405,Turmeric,Clay Loam,4.4,NPK
+1406,Pineapple,Acidic Soil,9.79,Organic
+1407,Plum,Alluvial,6.01,Organic
+1408,Broccoli,Black Soil,7.44,NPK
+1409,Muskmelon,Red Soil,5.41,Organic
+1410,Cabbage,Clay,4.99,NPK
+1411,Brinjal,Sandy,8.08,Organic
+1412,Blackberry,Laterite,5.58,Urea
+1413,Turnip,Red Soil,5.95,NPK
+1414,Pigeon Pea,Clay Loam,3.25,PK
+1415,Onion,Sandy Loam,2.97,NPK
+1416,Coffee,Sandy Loam,0.99,Organic
+1417,Beetroot,Clay Loam,5.11,NPK
+1418,Brinjal,Clay Loam,2.89,NPK
+1419,Muskmelon,Clay Loam,0.63,NPK
+1420,Cotton,Sandy Loam,7.52,Organic
+1421,Plum,Black Soil,2.98,NPK
+1422,Tea,Black Soil,8.09,NPK
+1423,Peach,Alluvial,9.69,Organic
+1424,Cinnamon,Red Soil,7.65,Organic
+1425,Potato,Clay,6.78,NPK
+1426,Coffee,Clay,5.99,Organic
+1427,Blackberry,Clay Loam,7.68,NK
+1428,Coffee,Red Soil,4.29,Organic
+1429,Wheat,Clay,4.11,Urea
+1430,Sunflower,Clay Loam,1.88,NPK
+1431,Banana,Clay Loam,9.31,NK
+1432,Papaya,Sandy,6.99,Organic
+1433,Wheat,Laterite,9.58,Organic
+1434,Millet,Laterite,3.07,Organic
+1435,Maize,Sandy Loam,4.22,Organic
+1436,Lemon,Sandy Loam,7.82,Organic
+1437,Cucumber,Laterite,5.7,NPK
+1438,Bottle Gourd,Acidic Soil,4.41,Organic
+1439,Spinach,Laterite,2.58,NPK
+1440,Garlic,Acidic Soil,0.73,Organic
+1441,Green Gram,Sandy Loam,6.56,PK
+1442,Cashew,Alluvial,8.64,Organic
+1443,Cucumber,Alluvial,7.11,NPK
+1444,Sugarcane,Alluvial,6.57,Urea
+1445,Muskmelon,Loamy,7.08,Organic
+1446,Parsnip,Clay Loam,2.04,NPK
+1447,Blueberry,Loamy,4.19,NK
+1448,Mango,Clay Loam,2.19,NK
+1449,Ginger,Sandy Loam,4.23,NPK
+1450,Cardamom,Black Soil,5.64,NPK
+1451,Cardamom,Red Soil,7.3,Organic
+1452,Brinjal,Alluvial,5.93,NPK
+1453,Spinach,Acidic Soil,9.02,Organic
+1454,Apple,Acidic Soil,6.81,Organic
+1455,Pea,Loamy,5.96,PK
+1456,Tea,Red Soil,4.64,Organic
+1457,Bottle Gourd,Sandy,2.65,Organic
+1458,Sweet Potato,Alluvial,5.89,NPK
+1459,Pigeon Pea,Laterite,6.98,PK
+1460,Cabbage,Laterite,5.58,NPK
+1461,Broccoli,Red Soil,7.72,NPK
+1462,Ginger,Black Soil,5.77,NPK
+1463,Garlic,Clay Loam,7.11,NPK
+1464,Pigeon Pea,Red Soil,1.31,PK
+1465,Garlic,Black Soil,0.84,Organic
+1466,Tea,Loamy,1.1,Organic
+1467,Orange,Red Soil,5.57,NK
+1468,Spinach,Acidic Soil,0.85,Organic
+1469,Black Gram,Loamy,1.62,PK
+1470,Vanilla,Red Soil,9.43,Organic
+1471,Wheat,Black Soil,7.54,Urea
+1472,Brinjal,Acidic Soil,7.49,Organic
+1473,Barley,Red Soil,9.12,Organic
+1474,Lentil,Black Soil,0.64,PK
+1475,Orange,Alluvial,4.83,Organic
+1476,Bottle Gourd,Alluvial,1.58,NPK
+1477,Groundnut,Alluvial,8.14,PK
+1478,Radish,Laterite,1.65,NPK
+1479,Chickpea,Laterite,8.45,PK
+1480,Black Gram,Sandy Loam,2.15,PK
+1481,Muskmelon,Black Soil,7.7,NPK
+1482,Plum,Sandy,2.07,Organic
+1483,Black Gram,Black Soil,1.45,PK
+1484,Pomegranate,Black Soil,0.65,NPK
+1485,Apple,Acidic Soil,2.2,Organic
+1486,Mustard,Loamy,7.09,Organic
+1487,Sunflower,Black Soil,2.46,NPK
+1488,Vanilla,Red Soil,4.41,Organic
+1489,Bitter Gourd,Sandy Loam,2.21,NPK
+1490,Cabbage,Clay Loam,3.8,Organic
+1491,Garlic,Alluvial,9.87,NPK
+1492,Pineapple,Sandy,5.32,Organic
+1493,Grape,Clay Loam,1.0,NK
+1494,Cinnamon,Red Soil,5.23,Organic
+1495,Black Gram,Acidic Soil,6.63,Organic
+1496,Sorghum,Clay Loam,3.68,NPK
+1497,Strawberry,Acidic Soil,1.49,Organic
+1498,Wheat,Black Soil,2.0,NK
+1499,Brinjal,Clay,7.35,NPK
+1500,Parsnip,Loamy,2.39,NPK

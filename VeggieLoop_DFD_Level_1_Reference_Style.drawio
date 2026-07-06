@@ -1,0 +1,154 @@
+<mxfile host="app.diagrams.net" modified="2026-06-12T00:00:00.000Z" agent="Codex" version="24.7.17" type="device">
+  <diagram id="core-level-1" name="DFD Level 1 - Core Workflow">
+    <mxGraphModel dx="1600" dy="1000" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <mxCell id="title" value="VeggieLoop - Data Flow Diagram Level 1 (Core Workflow)" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="400" y="20" width="850" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- External entities -->
+        <mxCell id="provider" value="Waste Provider" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="150" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="admin" value="Admin" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="490" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="workers" value="Driver / Helper" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="40" y="760" width="150" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="manager" value="Fertilizer Manager" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="170" width="160" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="buyer" value="Buyer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=15;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="1450" y="700" width="160" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Processes -->
+        <mxCell id="p1" value="1.0&lt;br&gt;&lt;b&gt;Create Waste Request&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="280" y="125" width="190" height="100" as="geometry"/>
+        </mxCell>
+        <mxCell id="p2" value="2.0&lt;br&gt;&lt;b&gt;Assign Workers &amp;&lt;br&gt;Manage Pickup&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="280" y="410" width="210" height="110" as="geometry"/>
+        </mxCell>
+        <mxCell id="p3" value="3.0&lt;br&gt;&lt;b&gt;Collect, Verify &amp;&lt;br&gt;Resolve Quantity&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="550" y="650" width="220" height="115" as="geometry"/>
+        </mxCell>
+        <mxCell id="p4" value="4.0&lt;br&gt;&lt;b&gt;Convert Waste &amp;&lt;br&gt;Complete Batch&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="825" y="280" width="220" height="115" as="geometry"/>
+        </mxCell>
+        <mxCell id="p5" value="5.0&lt;br&gt;&lt;b&gt;Manage Fertilizer&lt;br&gt;Stock &amp; Marketplace&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="140" width="225" height="115" as="geometry"/>
+        </mxCell>
+        <mxCell id="p6" value="6.0&lt;br&gt;&lt;b&gt;Manage Order,&lt;br&gt;Delivery &amp; COD&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="1130" y="610" width="225" height="115" as="geometry"/>
+        </mxCell>
+        <mxCell id="p7" value="7.0&lt;br&gt;&lt;b&gt;Distribute Provider&lt;br&gt;Wages&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=14;" vertex="1" parent="1">
+          <mxGeometry x="820" y="860" width="225" height="110" as="geometry"/>
+        </mxCell>
+
+        <!-- Data stores -->
+        <mxCell id="d1" value="D1   tb_user / tb_worker_leave" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="250" y="570" width="260" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d2" value="D2   tb_pickup_task / tb_pickup_item" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="520" y="265" width="300" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d3" value="D3   tb_verification / tb_dispute" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="530" y="810" width="290" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d4" value="D4   tb_batch / tb_batch_contribution" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="800" y="440" width="320" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d5" value="D5   tb_fertilizer_stock / tb_stock_lot" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1110" y="320" width="315" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d6" value="D6   tb_order / tb_delivery_event / tb_stock_allocation" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="1080" y="780" width="370" height="60" as="geometry"/>
+        </mxCell>
+        <mxCell id="d7" value="D7   tb_provider_payment" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="1">
+          <mxGeometry x="790" y="1010" width="285" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Flows: provider / pickup -->
+        <mxCell id="e1" value="waste details" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="provider" target="p1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e2" value="request confirmation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="p1" target="provider"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e3" value="new pickup request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="p1" target="d2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e4" value="pickup data" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="d2" target="p2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e5" value="assignment details" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="admin" target="p2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e6" value="workers / availability" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="d1" target="p2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e7" value="assigned pickup" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="p2" target="workers"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e8" value="collection / measurement" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="workers" target="p3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e9" value="verified quantities / dispute" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="p3" target="d3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e10" value="accept / dispute" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="provider" target="p3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e11" value="resolve dispute" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="admin" target="p3"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- Production and stock -->
+        <mxCell id="e12" value="completed verified pickup" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="d3" target="p4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e13" value="convert / produced quantity" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="manager" target="p4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e14" value="batch / provider contribution" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="p4" target="d4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e15" value="completed production" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="d4" target="p5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e16" value="catalog updates" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="manager" target="p5"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e17" value="fertilizer stock" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="p5" target="d5"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <!-- Orders, delivery, wages -->
+        <mxCell id="e18" value="view stock / place order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="buyer" target="p6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e19" value="available stock" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="d5" target="p6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e20" value="assign delivery driver" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="admin" target="p6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e21" value="delivery status" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="workers" target="p6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e22" value="order / delivery / COD" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="p6" target="d6"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e23" value="delivery confirmation" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="p6" target="buyer"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e24" value="completed paid order" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="d6" target="p7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e25" value="provider contributions" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="d4" target="p7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e26" value="wage pool / mark paid" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="admin" target="p7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e27" value="provider payment" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="p7" target="d7"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="e28" value="earnings status" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="1" source="p7" target="provider"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="caption" value="Figure: DFD Level 1 - Core Workflow" style="text;html=1;align=center;fontSize=16;fontStyle=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="1100" width="420" height="30" as="geometry"/>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+
+  <diagram id="support-level-1" name="DFD Level 1 - Supporting Services">
+    <mxGraphModel dx="1400" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1654" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="s0"/>
+        <mxCell id="s1" parent="s0"/>
+        <mxCell id="stitle" value="VeggieLoop - Data Flow Diagram Level 1 (Supporting Services)" style="text;html=1;align=center;verticalAlign=middle;fontSize=24;fontStyle=1;" vertex="1" parent="s1"><mxGeometry x="400" y="25" width="850" height="40" as="geometry"/></mxCell>
+
+        <mxCell id="allusers" value="All System Users" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=15;fontStyle=1;" vertex="1" parent="s1"><mxGeometry x="70" y="180" width="170" height="60" as="geometry"/></mxCell>
+        <mxCell id="sadmin" value="Admin" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=15;fontStyle=1;" vertex="1" parent="s1"><mxGeometry x="70" y="650" width="170" height="60" as="geometry"/></mxCell>
+        <mxCell id="sbuyer" value="Buyer" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=15;fontStyle=1;" vertex="1" parent="s1"><mxGeometry x="1400" y="180" width="170" height="60" as="geometry"/></mxCell>
+        <mxCell id="smanager" value="Fertilizer Manager" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=15;fontStyle=1;" vertex="1" parent="s1"><mxGeometry x="1400" y="650" width="170" height="60" as="geometry"/></mxCell>
+
+        <mxCell id="sp1" value="8.0&lt;br&gt;&lt;b&gt;Authenticate &amp;&lt;br&gt;Manage Profile&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=14;" vertex="1" parent="s1"><mxGeometry x="350" y="135" width="210" height="110" as="geometry"/></mxCell>
+        <mxCell id="sp2" value="9.0&lt;br&gt;&lt;b&gt;Manage Notifications,&lt;br&gt;Leaves &amp; Support&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=14;" vertex="1" parent="s1"><mxGeometry x="350" y="500" width="230" height="115" as="geometry"/></mxCell>
+        <mxCell id="sp3" value="10.0&lt;br&gt;&lt;b&gt;Generate Fertilizer&lt;br&gt;Recommendations&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=14;" vertex="1" parent="s1"><mxGeometry x="1050" y="135" width="220" height="110" as="geometry"/></mxCell>
+        <mxCell id="sp4" value="11.0&lt;br&gt;&lt;b&gt;Generate Admin&lt;br&gt;Reports&lt;/b&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=14;" vertex="1" parent="s1"><mxGeometry x="1050" y="500" width="220" height="110" as="geometry"/></mxCell>
+
+        <mxCell id="sd1" value="D8   tb_user / tb_profile" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="s1"><mxGeometry x="650" y="140" width="260" height="60" as="geometry"/></mxCell>
+        <mxCell id="sd2" value="D9   tb_notification / tb_leave / tb_support_ticket" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="s1"><mxGeometry x="630" y="505" width="360" height="60" as="geometry"/></mxCell>
+        <mxCell id="sd3" value="D10   tb_recommendation / tb_stock_request / tb_review" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="s1"><mxGeometry x="1000" y="300" width="390" height="60" as="geometry"/></mxCell>
+        <mxCell id="sd4" value="D11   reports / workflow records" style="shape=datastore;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#000000;strokeWidth=2;fontSize=13;" vertex="1" parent="s1"><mxGeometry x="1000" y="690" width="310" height="60" as="geometry"/></mxCell>
+
+        <mxCell id="se1" value="login / profile data" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="s1" source="allusers" target="sp1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="se2" value="account records" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="s1" source="sp1" target="sd1"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="se3" value="leave / support request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="s1" source="allusers" target="sp2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="se4" value="manage requests" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="s1" source="sadmin" target="sp2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="se5" value="notifications / leaves / tickets" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="s1" source="sp2" target="sd2"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="se6" value="crop / soil / area" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="s1" source="sbuyer" target="sp3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="se7" value="recommendation / review" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="s1" source="sp3" target="sd3"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="se8" value="stock request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="s1" source="sd3" target="smanager"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="se9" value="report request" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="s1" source="sadmin" target="sp4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="se10" value="workflow records" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="s1" source="sd4" target="sp4"><mxGeometry relative="1" as="geometry"/></mxCell>
+        <mxCell id="se11" value="system reports" style="edgeStyle=orthogonalEdgeStyle;rounded=0;html=1;endArrow=classic;endFill=1;strokeColor=#000000;fontSize=12;" edge="1" parent="s1" source="sp4" target="sadmin"><mxGeometry relative="1" as="geometry"/></mxCell>
+
+        <mxCell id="scaption" value="Figure: DFD Level 1 - Supporting Services" style="text;html=1;align=center;fontSize=16;fontStyle=1;" vertex="1" parent="s1"><mxGeometry x="610" y="1060" width="430" height="30" as="geometry"/></mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

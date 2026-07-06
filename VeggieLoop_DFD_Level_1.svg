@@ -1,0 +1,227 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1250" viewBox="0 0 1800 1250">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#33483d"/>
+    </marker>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="5" flood-color="#143525" flood-opacity=".15"/>
+    </filter>
+    <style>
+      .title{font:700 34px Arial,sans-serif;fill:#10291c}
+      .subtitle{font:500 16px Arial,sans-serif;fill:#52665b}
+      .entity{fill:#fff;stroke:#174d34;stroke-width:3;rx:8;filter:url(#shadow)}
+      .entityText{font:700 18px Arial,sans-serif;fill:#153c29;text-anchor:middle}
+      .process{fill:#e3f6e9;stroke:#218654;stroke-width:3;filter:url(#shadow)}
+      .processNo{font:700 15px Arial,sans-serif;fill:#218654;text-anchor:middle}
+      .processText{font:700 17px Arial,sans-serif;fill:#123e29;text-anchor:middle}
+      .store{fill:#fffdf8;stroke:#946b22;stroke-width:2.5;filter:url(#shadow)}
+      .storeLine{stroke:#946b22;stroke-width:2.5}
+      .storeId{font:700 14px Arial,sans-serif;fill:#946b22;text-anchor:middle}
+      .storeText{font:700 15px Arial,sans-serif;fill:#3b3323;text-anchor:middle}
+      .flow{fill:none;stroke:#33483d;stroke-width:2.2;marker-end:url(#arrow)}
+      .flowLabel{font:600 12px Arial,sans-serif;fill:#475b50;text-anchor:middle}
+      .legend{font:600 14px Arial,sans-serif;fill:#52665b}
+    </style>
+  </defs>
+
+  <rect width="1800" height="1250" fill="#f7faf7"/>
+  <rect x="35" y="30" width="1730" height="1170" rx="24" fill="#ffffff" stroke="#d7e5da" stroke-width="2"/>
+  <text x="900" y="78" class="title" text-anchor="middle">VeggieLoop - Data Flow Diagram Level 1</text>
+  <text x="900" y="108" class="subtitle" text-anchor="middle">Smart Vegetable Waste Collection and Organic Fertilizer Management System</text>
+
+  <!-- External entities -->
+  <rect x="75" y="210" width="190" height="70" class="entity"/>
+  <text x="170" y="252" class="entityText">Waste Provider</text>
+
+  <rect x="75" y="555" width="190" height="70" class="entity"/>
+  <text x="170" y="597" class="entityText">Admin</text>
+
+  <rect x="75" y="875" width="190" height="70" class="entity"/>
+  <text x="170" y="907" class="entityText">Driver &amp; Helper</text>
+  <text x="170" y="928" class="entityText" style="font-size:13px">(Workers)</text>
+
+  <rect x="1535" y="315" width="190" height="70" class="entity"/>
+  <text x="1630" y="357" class="entityText">Fertilizer Manager</text>
+
+  <rect x="1535" y="780" width="190" height="70" class="entity"/>
+  <text x="1630" y="822" class="entityText">Buyer</text>
+
+  <!-- Processes -->
+  <ellipse cx="500" cy="190" rx="150" ry="65" class="process"/>
+  <text x="500" y="174" class="processNo">1.0</text>
+  <text x="500" y="198" class="processText">Manage Users, Roles</text>
+  <text x="500" y="220" class="processText">&amp; Worker Approvals</text>
+
+  <ellipse cx="500" cy="410" rx="150" ry="65" class="process"/>
+  <text x="500" y="394" class="processNo">2.0</text>
+  <text x="500" y="418" class="processText">Manage Waste Requests</text>
+  <text x="500" y="440" class="processText">&amp; Pickup Assignments</text>
+
+  <ellipse cx="500" cy="690" rx="150" ry="65" class="process"/>
+  <text x="500" y="674" class="processNo">3.0</text>
+  <text x="500" y="698" class="processText">Verify Quantities</text>
+  <text x="500" y="720" class="processText">&amp; Resolve Disputes</text>
+
+  <ellipse cx="885" cy="350" rx="155" ry="68" class="process"/>
+  <text x="885" y="332" class="processNo">4.0</text>
+  <text x="885" y="357" class="processText">Convert Waste &amp;</text>
+  <text x="885" y="379" class="processText">Manage Production Batches</text>
+
+  <ellipse cx="1250" cy="350" rx="155" ry="68" class="process"/>
+  <text x="1250" y="332" class="processNo">5.0</text>
+  <text x="1250" y="357" class="processText">Manage Fertilizer</text>
+  <text x="1250" y="379" class="processText">Inventory &amp; Marketplace</text>
+
+  <ellipse cx="1250" cy="650" rx="155" ry="68" class="process"/>
+  <text x="1250" y="632" class="processNo">6.0</text>
+  <text x="1250" y="657" class="processText">Manage Orders, Delivery</text>
+  <text x="1250" y="679" class="processText">&amp; COD Confirmation</text>
+
+  <ellipse cx="885" cy="820" rx="155" ry="68" class="process"/>
+  <text x="885" y="802" class="processNo">7.0</text>
+  <text x="885" y="827" class="processText">Distribute Provider Wages</text>
+  <text x="885" y="849" class="processText">&amp; Generate Reports</text>
+
+  <ellipse cx="500" cy="990" rx="150" ry="65" class="process"/>
+  <text x="500" y="974" class="processNo">8.0</text>
+  <text x="500" y="998" class="processText">Manage Notifications,</text>
+  <text x="500" y="1020" class="processText">Leaves &amp; Support</text>
+
+  <!-- Data stores -->
+  <g>
+    <rect x="770" y="145" width="255" height="70" class="store"/>
+    <line x1="820" y1="145" x2="820" y2="215" class="storeLine"/>
+    <text x="795" y="185" class="storeId">D1</text>
+    <text x="922" y="176" class="storeText">Users, Profiles</text>
+    <text x="922" y="197" class="storeText">&amp; Worker Leaves</text>
+  </g>
+
+  <g>
+    <rect x="320" y="515" width="305" height="70" class="store"/>
+    <line x1="370" y1="515" x2="370" y2="585" class="storeLine"/>
+    <text x="345" y="555" class="storeId">D2</text>
+    <text x="500" y="546" class="storeText">Vegetables, Pickup Tasks</text>
+    <text x="500" y="567" class="storeText">&amp; Pickup Items</text>
+  </g>
+
+  <g>
+    <rect x="690" y="600" width="300" height="70" class="store"/>
+    <line x1="740" y1="600" x2="740" y2="670" class="storeLine"/>
+    <text x="715" y="640" class="storeId">D3</text>
+    <text x="865" y="631" class="storeText">Waste Verifications</text>
+    <text x="865" y="652" class="storeText">&amp; Quantity Disputes</text>
+  </g>
+
+  <g>
+    <rect x="770" y="465" width="300" height="70" class="store"/>
+    <line x1="820" y1="465" x2="820" y2="535" class="storeLine"/>
+    <text x="795" y="505" class="storeId">D4</text>
+    <text x="945" y="496" class="storeText">Fertilizer Batches</text>
+    <text x="945" y="517" class="storeText">&amp; Batch Contributions</text>
+  </g>
+
+  <g>
+    <rect x="1130" y="465" width="315" height="70" class="store"/>
+    <line x1="1180" y1="465" x2="1180" y2="535" class="storeLine"/>
+    <text x="1155" y="505" class="storeId">D5</text>
+    <text x="1310" y="486" class="storeText">Fertilizer Stock, Reviews</text>
+    <text x="1310" y="507" class="storeText">&amp; Recommendations</text>
+    <text x="1310" y="528" class="storeText">Stock Requests</text>
+  </g>
+
+  <g>
+    <rect x="1120" y="780" width="330" height="70" class="store"/>
+    <line x1="1170" y1="780" x2="1170" y2="850" class="storeLine"/>
+    <text x="1145" y="820" class="storeId">D6</text>
+    <text x="1310" y="801" class="storeText">Orders, Delivery Events</text>
+    <text x="1310" y="822" class="storeText">&amp; Stock Allocations</text>
+    <text x="1310" y="843" class="storeText">COD Payment Status</text>
+  </g>
+
+  <g>
+    <rect x="680" y="965" width="360" height="70" class="store"/>
+    <line x1="730" y1="965" x2="730" y2="1035" class="storeLine"/>
+    <text x="705" y="1005" class="storeId">D7</text>
+    <text x="885" y="986" class="storeText">Provider Payments, Notifications</text>
+    <text x="885" y="1007" class="storeText">&amp; Support Tickets</text>
+    <text x="885" y="1028" class="storeText">Reports Data</text>
+  </g>
+
+  <!-- Main flows -->
+  <path d="M265 245 C350 245 345 210 350 205" class="flow"/>
+  <text x="315" y="229" class="flowLabel">registration / profile</text>
+  <path d="M265 575 C340 520 350 270 390 235" class="flow"/>
+  <text x="322" y="410" class="flowLabel">approvals / user management</text>
+  <path d="M650 190 L770 180" class="flow"/>
+  <text x="710" y="170" class="flowLabel">user records</text>
+
+  <path d="M265 260 C350 300 345 380 350 395" class="flow"/>
+  <text x="315" y="337" class="flowLabel">waste request / confirmation</text>
+  <path d="M265 590 C350 560 340 455 355 435" class="flow"/>
+  <text x="315" y="500" class="flowLabel">worker assignment</text>
+  <path d="M265 900 C360 830 350 480 380 455" class="flow"/>
+  <text x="305" y="725" class="flowLabel">collection status</text>
+  <path d="M500 475 L480 515" class="flow"/>
+  <text x="550" y="500" class="flowLabel">pickup records</text>
+
+  <path d="M265 910 C370 890 350 735 365 715" class="flow"/>
+  <text x="320" y="820" class="flowLabel">measured quantities</text>
+  <path d="M265 275 C350 420 350 650 360 675" class="flow"/>
+  <text x="300" y="510" class="flowLabel">accept / dispute</text>
+  <path d="M265 605 C350 635 350 670 360 680" class="flow"/>
+  <text x="320" y="647" class="flowLabel">resolve dispute</text>
+  <path d="M650 690 L690 650" class="flow"/>
+  <text x="665" y="650" class="flowLabel">verification data</text>
+
+  <path d="M625 410 C710 400 720 365 730 360" class="flow"/>
+  <text x="690" y="388" class="flowLabel">completed verified pickup</text>
+  <path d="M1535 350 L1405 350" class="flow"/>
+  <text x="1470" y="335" class="flowLabel">convert / complete batch</text>
+  <path d="M885 418 L910 465" class="flow"/>
+  <text x="840" y="445" class="flowLabel">batch &amp; contributions</text>
+
+  <path d="M1040 350 L1095 350" class="flow"/>
+  <text x="1068" y="334" class="flowLabel">produced quantity</text>
+  <path d="M1535 365 C1450 420 1420 430 1380 450" class="flow"/>
+  <text x="1468" y="420" class="flowLabel">catalog updates</text>
+  <path d="M1250 418 L1280 465" class="flow"/>
+  <text x="1205" y="445" class="flowLabel">stock / reviews</text>
+
+  <path d="M1535 815 C1450 800 1435 715 1390 675" class="flow"/>
+  <text x="1485" y="745" class="flowLabel">order / confirm delivery</text>
+  <path d="M1405 650 C1460 650 1490 720 1535 790" class="flow"/>
+  <text x="1480" y="665" class="flowLabel">status / COD receipt</text>
+  <path d="M1250 718 L1280 780" class="flow"/>
+  <text x="1205" y="750" class="flowLabel">order &amp; delivery data</text>
+  <path d="M265 900 C610 930 980 720 1095 670" class="flow"/>
+  <text x="720" y="870" class="flowLabel">assigned delivery updates</text>
+  <path d="M265 590 C650 590 920 620 1095 645" class="flow"/>
+  <text x="710" y="605" class="flowLabel">assign delivery driver</text>
+
+  <path d="M1120 815 L1040 820" class="flow"/>
+  <text x="1080" y="803" class="flowLabel">completed paid order</text>
+  <path d="M885 888 L875 965" class="flow"/>
+  <text x="820" y="930" class="flowLabel">payments / reports</text>
+  <path d="M730 820 C550 780 320 650 265 610" class="flow"/>
+  <text x="500" y="755" class="flowLabel">admin reports / payment actions</text>
+  <path d="M730 835 C520 820 320 320 265 270" class="flow"/>
+  <text x="500" y="620" class="flowLabel">provider wage status</text>
+
+  <path d="M265 930 C350 950 355 980 360 985" class="flow"/>
+  <text x="315" y="965" class="flowLabel">leave / support request</text>
+  <path d="M265 615 C350 760 350 950 360 975" class="flow"/>
+  <text x="320" y="845" class="flowLabel">manage tickets / leaves</text>
+  <path d="M650 990 L680 1000" class="flow"/>
+  <text x="660" y="980" class="flowLabel">notifications / tickets</text>
+  <path d="M650 965 C920 900 1280 880 1535 830" class="flow"/>
+  <text x="1080" y="900" class="flowLabel">buyer notifications / support</text>
+  <path d="M650 975 C930 760 1260 520 1535 375" class="flow"/>
+  <text x="1130" y="630" class="flowLabel">manager notifications / support</text>
+
+  <!-- Legend -->
+  <rect x="95" y="1110" width="180" height="48" class="entity"/><text x="185" y="1140" class="legend" text-anchor="middle">External Entity</text>
+  <ellipse cx="470" cy="1134" rx="100" ry="35" class="process"/><text x="470" y="1140" class="legend" text-anchor="middle">Process</text>
+  <rect x="650" y="1110" width="220" height="48" class="store"/><line x1="695" y1="1110" x2="695" y2="1158" class="storeLine"/><text x="780" y="1140" class="legend" text-anchor="middle">Data Store</text>
+  <path d="M960 1134 L1140 1134" class="flow"/><text x="1050" y="1120" class="legend" text-anchor="middle">Data Flow</text>
+  <text x="1680" y="1165" class="subtitle" text-anchor="end">Figure: DFD Level 1</text>
+</svg>

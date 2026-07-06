@@ -1,0 +1,2045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VeggieLoop E-Commerce Storefront</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --primary: #10b981;
+            --primary-dark: #059669;
+            --primary-light: #d1fae5;
+            --secondary: #14b8a6;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --gray-light: #f1f5f9;
+            --gray-medium: #cbd5e1;
+            --gray-dark: #475569;
+            --danger: #ef4444;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --glass-bg: rgba(255, 255, 255, 0.75);
+            --glass-border: rgba(255, 255, 255, 0.5);
+            --shadow-sm: 0 2px 8px -1px rgba(0, 0, 0, 0.05);
+            --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 16px -6px rgba(0, 0, 0, 0.05);
+            --shadow-lg: 0 20px 40px -10px rgba(0, 0, 0, 0.08);
+            --radius-sm: 8px;
+            --radius-md: 16px;
+            --radius-lg: 24px;
+        }
+
+        /* Dark mode palette override */
+        [data-theme="dark"] {
+            --light: #0b0f19;
+            --dark: #f8fafc;
+            --gray-light: #1e293b;
+            --gray-medium: #334155;
+            --gray-dark: #94a3b8;
+            --glass-bg: rgba(15, 23, 42, 0.65);
+            --glass-border: rgba(255, 255, 255, 0.08);
+            --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            transition: background-color 0.3s ease, border-color 0.3s ease, color 0.3s ease;
+        }
+
+        body {
+            background: radial-gradient(circle at 10% 20%, rgba(240, 253, 244, 0.5) 0%, rgba(248, 250, 252, 1) 90%);
+            color: var(--gray-dark);
+            min-height: 100vh;
+            overflow-x: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+
+        body[data-theme="dark"] {
+            background: radial-gradient(circle at 10% 20%, rgba(6, 78, 59, 0.1) 0%, rgba(11, 15, 25, 1) 90%);
+        }
+
+        /* Top Notification banner */
+        .alert-container {
+            position: fixed;
+            top: 24px;
+            right: 24px;
+            z-index: 9999;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            max-width: 400px;
+            width: calc(100% - 48px);
+        }
+
+        .alert-toast {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            padding: 16px 20px;
+            border-radius: var(--radius-md);
+            box-shadow: var(--shadow-lg);
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transform: translateX(120%);
+            animation: slideIn 0.3s forwards cubic-bezier(0.16, 1, 0.3, 1);
+            color: var(--dark);
+        }
+
+        .alert-toast.success { border-left: 4px solid var(--success); }
+        .alert-toast.danger { border-left: 4px solid var(--danger); }
+        .alert-toast.warning { border-left: 4px solid var(--warning); }
+
+        @keyframes slideIn {
+            to { transform: translateX(0); }
+        }
+
+        /* App Layout Container */
+        .app-container {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Top Navigation Bar */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 24px 0;
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+        }
+
+        .logo-icon {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: var(--radius-sm);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            font-weight: 700;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+        }
+
+        .logo-text {
+            font-family: 'Outfit', sans-serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--dark);
+            letter-spacing: -0.5px;
+        }
+
+        .logo-sub {
+            color: var(--primary);
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            padding: 10px 20px;
+            border-radius: var(--radius-sm);
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            box-shadow: 0 4px 12px rgba(16, 185, 129, 0.2);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 16px rgba(16, 185, 129, 0.3);
+        }
+
+        .btn-secondary {
+            background: var(--glass-bg);
+            color: var(--dark);
+            border: 1px solid var(--glass-border);
+        }
+
+        .btn-secondary:hover {
+            background: var(--gray-light);
+        }
+
+        /* Auth View Panels */
+        .auth-container {
+            max-width: 440px;
+            width: 100%;
+            margin: auto;
+            padding: 40px 32px;
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            box-shadow: var(--shadow-lg);
+            animation: fadeIn 0.4s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(12px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .auth-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 28px;
+            color: var(--dark);
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        .auth-subtitle {
+            font-size: 14px;
+            color: var(--gray-dark);
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-label {
+            display: block;
+            margin-bottom: 8px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 12px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--gray-medium);
+            background: rgba(255, 255, 255, 0.8);
+            color: var(--dark);
+            font-size: 14px;
+            outline: none;
+        }
+
+        .form-input:focus {
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px var(--primary-light);
+        }
+
+        .auth-switch {
+            text-align: center;
+            margin-top: 20px;
+            font-size: 13px;
+        }
+
+        .auth-switch a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* Dashboard Hub Layout */
+        .dashboard-layout {
+            display: grid;
+            grid-template-columns: 240px 1fr;
+            gap: 32px;
+            margin-top: 32px;
+            padding-bottom: 64px;
+        }
+
+        @media (max-width: 768px) {
+            .dashboard-layout {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* Left Side Navigation */
+        .sidebar {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .sidebar-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            padding: 14px 20px;
+            border-radius: var(--radius-sm);
+            color: var(--gray-dark);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            cursor: pointer;
+            background: transparent;
+            border: none;
+            text-align: left;
+        }
+
+        .sidebar-item:hover, .sidebar-item.active {
+            background: var(--glass-bg);
+            border: 1px solid var(--glass-border);
+            color: var(--primary);
+            box-shadow: var(--shadow-sm);
+        }
+
+        /* Main Store Dashboard Panel */
+        .main-content {
+            animation: fadeIn 0.3s ease-out;
+        }
+
+        .dashboard-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 24px;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+
+        .page-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 24px;
+            color: var(--dark);
+            font-weight: 700;
+        }
+
+        /* Search & Filter Options bar */
+        .filter-bar {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 24px;
+            flex-wrap: wrap;
+            width: 100%;
+        }
+
+        .search-wrapper {
+            flex: 1;
+            position: relative;
+            min-width: 240px;
+        }
+
+        .search-icon {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--gray-dark);
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 12px 16px 12px 40px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--glass-border);
+            background: var(--glass-bg);
+            backdrop-filter: blur(8px);
+            color: var(--dark);
+            font-size: 14px;
+            outline: none;
+        }
+
+        .search-input:focus {
+            border-color: var(--primary);
+        }
+
+        .filter-select {
+            padding: 12px 16px;
+            border-radius: var(--radius-sm);
+            border: 1px solid var(--glass-border);
+            background: var(--glass-bg);
+            color: var(--dark);
+            font-size: 14px;
+            outline: none;
+            cursor: pointer;
+        }
+
+        /* E-commerce grid */
+        .ecommerce-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 24px;
+        }
+
+        /* Fertilizer Product Card */
+        .product-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-md);
+            overflow: hidden;
+            box-shadow: var(--shadow-sm);
+            display: flex;
+            flex-direction: column;
+            position: relative;
+        }
+
+        .product-card:hover {
+            transform: translateY(-4px);
+            box-shadow: var(--shadow-md);
+        }
+
+        .product-banner {
+            height: 140px;
+            background: linear-gradient(135deg, var(--primary-light) 0%, var(--secondary) 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 48px;
+            position: relative;
+        }
+
+        .stock-badge {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: 700;
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--dark);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .stock-badge.low {
+            background: var(--danger);
+            color: white;
+        }
+
+        .product-details {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+        }
+
+        .product-name {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 8px;
+            line-height: 1.3;
+        }
+
+        .product-price {
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--primary-dark);
+            margin-bottom: 16px;
+        }
+
+        .product-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 12px;
+            color: var(--gray-dark);
+            margin-top: auto;
+            border-top: 1px solid var(--gray-light);
+            padding-top: 16px;
+        }
+
+        /* Modals & Checkout Overlay */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(15, 23, 42, 0.4);
+            backdrop-filter: blur(4px);
+            z-index: 1000;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .modal-card {
+            background: var(--light);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-lg);
+            width: 100%;
+            max-width: 500px;
+            box-shadow: var(--shadow-lg);
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            max-height: 90vh;
+            animation: modalSlide 0.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes modalSlide {
+            from { transform: translateY(40px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .modal-header {
+            padding: 24px 28px;
+            border-bottom: 1px solid var(--gray-light);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .modal-title {
+            font-family: 'Outfit', sans-serif;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--dark);
+        }
+
+        .modal-close {
+            background: transparent;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+            color: var(--gray-dark);
+        }
+
+        .modal-body {
+            padding: 24px 28px;
+            overflow-y: auto;
+            flex: 1;
+        }
+
+        .modal-footer {
+            padding: 20px 28px;
+            border-top: 1px solid var(--gray-light);
+            display: flex;
+            justify-content: flex-end;
+            gap: 12px;
+        }
+
+        /* Checkout Form Items */
+        .summary-box {
+            background: var(--gray-light);
+            border-radius: var(--radius-sm);
+            padding: 16px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            font-weight: 700;
+            color: var(--dark);
+        }
+
+        .checkout-options {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-bottom: 24px;
+        }
+
+        .option-card {
+            border: 1px solid var(--gray-medium);
+            border-radius: var(--radius-sm);
+            padding: 16px;
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+            font-weight: 600;
+            color: var(--gray-dark);
+        }
+
+        .option-card.active {
+            border-color: var(--primary);
+            background: var(--primary-light);
+            color: var(--primary-dark);
+        }
+
+        /* Simulated Card Payment Form */
+        .card-details-form {
+            display: none;
+            background: rgba(255, 255, 255, 0.4);
+            border: 1px dashed var(--gray-medium);
+            padding: 16px;
+            border-radius: var(--radius-sm);
+            margin-bottom: 20px;
+            animation: fadeIn 0.3s;
+        }
+
+        /* Order History Table & List */
+        .order-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-md);
+            padding: 24px;
+            margin-bottom: 20px;
+            box-shadow: var(--shadow-sm);
+        }
+
+        .order-card-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid var(--gray-light);
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .order-id {
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--dark);
+        }
+
+        .order-date {
+            font-size: 12px;
+            color: var(--gray-dark);
+        }
+
+        .status-badge {
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            text-transform: capitalize;
+        }
+
+        .status-badge.pending { background: #fef3c7; color: #d97706; }
+        .status-badge.cash_on_delivery { background: #e0f2fe; color: #0284c7; }
+        .status-badge.completed { background: #d1fae5; color: #059669; }
+        .status-badge.delivered { background: #d1fae5; color: #059669; }
+        .status-badge.out_for_delivery { background: #e0f2fe; color: #0284c7; }
+        .status-badge.cancelled { background: #fee2e2; color: #dc2626; }
+
+        .order-details-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 16px;
+            margin-bottom: 20px;
+        }
+
+        .detail-item-title {
+            font-size: 11px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            color: var(--gray-dark);
+            margin-bottom: 4px;
+        }
+
+        .detail-item-value {
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--dark);
+        }
+
+        /* Order Tracking Stepper Timeline */
+        .stepper-timeline {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            margin: 24px 0 16px;
+            padding: 0 12px;
+        }
+
+        .stepper-timeline::before {
+            content: '';
+            position: absolute;
+            top: 12px;
+            left: 24px;
+            right: 24px;
+            height: 4px;
+            background: var(--gray-medium);
+            z-index: 1;
+        }
+
+        .step-progress-bar {
+            position: absolute;
+            top: 12px;
+            left: 24px;
+            height: 4px;
+            background: var(--primary);
+            z-index: 2;
+            transition: width 0.4s ease;
+            width: 0%;
+        }
+
+        .stepper-node {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            z-index: 3;
+            width: 48px;
+        }
+
+        .stepper-dot {
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            background: var(--light);
+            border: 3px solid var(--gray-medium);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--gray-dark);
+            transition: all 0.3s;
+        }
+
+        .stepper-node.active .stepper-dot {
+            border-color: var(--primary);
+            color: var(--primary);
+            box-shadow: 0 0 12px var(--primary-light);
+        }
+
+        .stepper-node.completed .stepper-dot {
+            background: var(--primary);
+            border-color: var(--primary);
+            color: white;
+        }
+
+        .stepper-label {
+            margin-top: 8px;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--gray-dark);
+            white-space: nowrap;
+        }
+
+        .stepper-node.active .stepper-label,
+        .stepper-node.completed .stepper-label {
+            color: var(--dark);
+        }
+
+        /* Payment Spinner loader */
+        .spinner-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            z-index: 50;
+            gap: 16px;
+        }
+
+        .spinner {
+            width: 40px;
+            height: 40px;
+            border: 4px solid var(--gray-medium);
+            border-top-color: var(--primary);
+            border-radius: 50%;
+            animation: spin 0.8s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 48px 24px;
+            background: var(--glass-bg);
+            border: 1px dashed var(--gray-medium);
+            border-radius: var(--radius-md);
+            color: var(--gray-dark);
+        }
+
+        /* Support Tickets Area */
+        .ticket-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .ticket-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(16px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--radius-md);
+            padding: 20px;
+        }
+
+        .ticket-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .ticket-subject {
+            font-weight: 700;
+            font-size: 16px;
+            color: var(--dark);
+        }
+
+        .ticket-message {
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .ticket-admin-response {
+            background: var(--gray-light);
+            padding: 12px 16px;
+            border-radius: var(--radius-sm);
+            border-left: 3px solid var(--secondary);
+            font-size: 13px;
+        }
+
+        .ticket-admin-title {
+            font-weight: 700;
+            margin-bottom: 4px;
+            color: var(--dark);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="alert-container" id="alert-container"></div>
+
+    <div class="app-container">
+        <!-- Header Section -->
+        <header>
+            <div class="logo-section" onclick="showSection('store-section')">
+                <div class="logo-icon">V</div>
+                <div class="logo-text">Veggie<span class="logo-sub">Loop</span></div>
+            </div>
+            <div class="nav-actions">
+                <button class="btn btn-secondary" id="theme-toggle" onclick="toggleTheme()" title="Toggle Dark/Light Mode">🌓</button>
+                <div id="auth-actions">
+                    <button class="btn btn-primary" onclick="showAuthModal('login')">Login / Register</button>
+                </div>
+                <div id="user-profile-widget" style="display: none; align-items: center; gap: 12px;">
+                    <span id="profile-name-display" style="font-weight: 600; font-size: 14px;"></span>
+                    <button class="btn btn-secondary" onclick="logoutUser()">Logout</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Dynamic Content Body -->
+        <div id="anonymous-landing" class="main-content" style="margin-top: 48px; text-align: center; max-width: 600px; margin-left: auto; margin-right: auto; display: block;">
+            <div style="font-size: 64px; margin-bottom: 16px;">🌱</div>
+            <h1 style="font-family: 'Outfit', sans-serif; font-size: 40px; font-weight: 800; color: var(--dark); margin-bottom: 16px; line-height: 1.2;">Smart Fertilizer E-Commerce Storefront</h1>
+            <p style="font-size: 16px; color: var(--gray-dark); margin-bottom: 32px;">Welcome to VeggieLoop. Purchase nutrient-rich organic fertilizer produced from recycled vegetable waste. Stock is refreshed automatically from our processing batches!</p>
+            <button class="btn btn-primary" style="padding: 14px 28px; font-size: 16px; border-radius: var(--radius-md);" onclick="showAuthModal('login')">Log In to View Catalog & Place Orders</button>
+        </div>
+
+        <div id="dashboard-hub" class="dashboard-layout" style="display: none;">
+            <!-- Navigation Sidebar -->
+            <aside class="sidebar">
+                <button class="sidebar-item active" id="nav-store" onclick="showSection('store-section')">
+                    🛍️ Shop Fertilizers
+                </button>
+                <button class="sidebar-item" id="nav-orders" onclick="showSection('orders-section')">
+                    📦 My Orders & Tracking
+                </button>
+                <button class="sidebar-item" id="nav-tickets" onclick="showSection('tickets-section')">
+                    💬 Support & Help
+                </button>
+                <button class="sidebar-item" id="nav-recommendations" onclick="showSection('recommendations-section')">
+                    🌱 Get Recommendation
+                </button>
+            </aside>
+
+            <!-- Main dashboard panel -->
+            <main class="main-content">
+                
+                <!-- SHOP SECTION -->
+                <section id="store-section" style="display: block;">
+                    <div class="dashboard-header">
+                        <h2 class="page-title">Available Fertilizers</h2>
+                    </div>
+                    
+                    <div class="filter-bar">
+                        <div class="search-wrapper">
+                            <span class="search-icon">🔍</span>
+                            <input type="text" class="search-input" id="search-bar" placeholder="Search fertilizers..." oninput="filterCatalog()">
+                        </div>
+                        <select class="filter-select" id="sort-select" onchange="filterCatalog()">
+                            <option value="recent">Sort by: Recently Added</option>
+                            <option value="price-low">Price: Low to High</option>
+                            <option value="price-high">Price: High to Low</option>
+                            <option value="stock">Availability: High Stock</option>
+                        </select>
+                    </div>
+
+                    <div class="ecommerce-grid" id="catalog-grid">
+                        <!-- Dynamic Product Cards Go Here -->
+                    </div>
+                </section>
+
+                <!-- ORDERS SECTION -->
+                <section id="orders-section" style="display: none;">
+                    <div class="dashboard-header">
+                        <h2 class="page-title">My Order History & Trackers</h2>
+                    </div>
+                    <div id="orders-list">
+                        <!-- Dynamic Order Cards Go Here -->
+                    </div>
+                </section>
+
+                <!-- SUPPORT TICKETS SECTION -->
+                <section id="tickets-section" style="display: none;">
+                    <div class="dashboard-header">
+                        <h2 class="page-title">Support Tickets</h2>
+                        <button class="btn btn-primary" onclick="openTicketModal()">New Support Ticket</button>
+                    </div>
+                    <div class="ticket-list" id="tickets-list">
+                        <!-- Dynamic Tickets Go Here -->
+                    </div>
+                </section>
+
+                <!-- RECOMMENDATIONS SECTION -->
+                <section id="recommendations-section" style="display: none;">
+                    <div class="dashboard-header">
+                        <h2 class="page-title">Fertilizer Recommendation</h2>
+                    </div>
+                    
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; margin-bottom: 32px;">
+                        <!-- Recommendation Input Form -->
+                        <div class="ticket-card" style="padding: 24px;">
+                            <h3 style="font-family: 'Outfit', sans-serif; font-size: 18px; font-weight: 700; color: var(--dark); margin-bottom: 16px;">
+                                Input Crop & Soil Details
+                            </h3>
+                            <form id="recommendation-form" onsubmit="handleRecommendationSubmit(event)">
+                                <div class="form-group">
+                                    <label class="form-label" for="rec-crop">Preferred Crop</label>
+                                    <select class="form-input" id="rec-crop" required>
+                                        <option value="" disabled selected>Select Crop</option>
+                                        <option value="Tomato">Tomato</option>
+                                        <option value="Rice">Rice</option>
+                                        <option value="Wheat">Wheat</option>
+                                        <option value="Maize">Maize</option>
+                                        <option value="Cabbage">Cabbage</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="rec-soil">Soil Type</label>
+                                    <select class="form-input" id="rec-soil" required>
+                                        <option value="" disabled selected>Select Soil Type</option>
+                                        <option value="Loamy">Loamy</option>
+                                        <option value="Clay">Clay</option>
+                                        <option value="Sandy">Sandy</option>
+                                        <option value="Silty">Silty</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label class="form-label" for="rec-area">Cultivation Area (Acres)</label>
+                                    <input class="form-input" type="number" step="0.01" id="rec-area" required min="0.01" placeholder="e.g. 1.5">
+                                </div>
+                                <button class="btn btn-primary" type="submit" style="width: 100%; padding: 12px; margin-top: 12px;">
+                                    Get Recommendation
+                                </button>
+                            </form>
+                        </div>
+                        
+                        <!-- Recommendation Result Display -->
+                        <div class="ticket-card" style="padding: 24px; display: flex; flex-direction: column; justify-content: center; position: relative; min-height: 280px;">
+                            <div id="rec-loader" class="spinner-overlay" style="border-radius: var(--radius-md);">
+                                <div class="spinner"></div>
+                                <div style="font-weight: 700; color: var(--dark); margin-top: 8px;">Analyzing Data...</div>
+                            </div>
+                            
+                            <div id="rec-result-placeholder" style="text-align: center; color: var(--gray-dark); padding: 20px;">
+                                <div style="font-size: 48px; margin-bottom: 8px;">🌾</div>
+                                <p>Submit crop details to calculate matching organic fertilizers and quantity requirements.</p>
+                            </div>
+                            
+                            <div id="rec-result-display" style="display: none;">
+                                <div style="background: var(--primary-light); color: var(--primary-dark); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 0.5px; padding: 4px 12px; border-radius: 12px; display: inline-block; margin-bottom: 12px;" id="rec-result-tag">
+                                    Recommended Choice
+                                </div>
+                                <h3 style="font-family: 'Outfit', sans-serif; font-size: 22px; font-weight: 700; color: var(--dark); margin-bottom: 8px;" id="rec-result-title">
+                                    Organic Standard
+                                </h3>
+                                <div style="font-size: 24px; font-weight: 800; color: var(--primary-dark); margin-bottom: 16px;" id="rec-result-qty">
+                                    30.00 kg
+                                </div>
+                                <p style="font-size: 14px; color: var(--gray-dark); line-height: 1.5; margin-bottom: 20px;" id="rec-result-reason">
+                                    Loamy soil suits balanced organic compost for tomato.
+                                </p>
+                                <div id="rec-result-action-box">
+                                    <!-- Dynamic buy option goes here -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Past Recommendations History -->
+                    <div style="margin-top: 32px;">
+                        <h3 style="font-family: 'Outfit', sans-serif; font-size: 18px; font-weight: 700; color: var(--dark); margin-bottom: 16px;">
+                            Past Recommendations
+                        </h3>
+                        <div class="ticket-list" id="recommendations-list">
+                            <!-- Dynamic past recommendations go here -->
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+    </div>
+
+    <!-- AUTHENTICATION DIALOG (LOGIN/REGISTER) -->
+    <div class="modal-overlay" id="auth-modal">
+        <div class="auth-container">
+            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 8px;">
+                <h2 class="auth-title" id="auth-form-title">Login</h2>
+                <button class="modal-close" onclick="closeAuthModal()">&times;</button>
+            </div>
+            <p class="auth-subtitle" id="auth-form-subtitle">Enter your credentials to continue to storefront</p>
+
+            <form id="auth-form" onsubmit="handleAuthSubmit(event)">
+                <input type="hidden" id="auth-mode" value="login">
+                
+                <div class="form-group" id="reg-name-group" style="display: none;">
+                    <label class="form-label" for="auth-name">Full Name</label>
+                    <input class="form-input" type="text" id="auth-name" placeholder="John Doe">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="auth-email">Email Address</label>
+                    <input class="form-input" type="email" id="auth-email" required placeholder="name@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label" for="auth-password">Password</label>
+                    <input class="form-input" type="password" id="auth-password" required placeholder="••••••••">
+                </div>
+
+                <div class="form-group" id="reg-phone-group" style="display: none;">
+                    <label class="form-label" for="auth-phone">Phone Number</label>
+                    <input class="form-input" type="tel" id="auth-phone" placeholder="10-digit mobile number">
+                </div>
+
+                <div class="form-group" id="reg-address-group" style="display: none;">
+                    <label class="form-label" for="auth-address">Delivery Address</label>
+                    <textarea class="form-input" id="auth-address" rows="3" placeholder="Enter default delivery address"></textarea>
+                </div>
+
+                <div class="form-group" id="reg-role-group" style="display: none;">
+                    <label class="form-label" for="auth-role">Account Type</label>
+                    <select class="form-input" id="auth-role">
+                        <option value="buyer" selected>Buyer (Storefront Access)</option>
+                        <option value="provider">Waste Provider</option>
+                        <option value="worker">Worker</option>
+                        <option value="fertilizer_manager">Fertilizer Manager</option>
+                    </select>
+                </div>
+
+                <button class="btn btn-primary" type="submit" style="width: 100%; padding: 12px; font-size: 15px; margin-top: 8px;" id="auth-submit-btn">
+                    Login
+                </button>
+            </form>
+
+            <div class="auth-switch" id="auth-switch-prompt">
+                Don't have an account? <a href="#" onclick="toggleAuthMode('register')">Register here</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 class="modal-title" id="checkout-prod-name">Checkout</h3>
+                <button class="modal-close" onclick="closeCheckoutModal()">&times;</button>
+            </div>
+            
+            <div class="modal-body" style="position: relative;">
+                <!-- Simulated payment overlay loader -->
+                <div class="spinner-overlay" id="checkout-loader">
+                    <div class="spinner"></div>
+                    <div style="font-weight: 700; color: var(--dark);" id="checkout-loader-text">Simulating Payment...</div>
+                    <div style="font-size: 12px; color: var(--gray-dark);">Connecting to gateway securely</div>
+                </div>
+
+                <form id="checkout-form" onsubmit="handlePlaceOrder(event)">
+                    <input type="hidden" id="checkout-fertilizer-id">
+                    
+                    <div style="display: flex; gap: 16px; margin-bottom: 20px; align-items: center;">
+                        <div style="font-size: 40px;" id="checkout-prod-emoji">🌱</div>
+                        <div>
+                            <div style="font-weight: 700; color: var(--dark);" id="checkout-prod-title">Premium Compost</div>
+                            <div style="font-size: 13px; color: var(--gray-dark);" id="checkout-prod-price-text">Price: 50.00 / kg</div>
+                            <div style="font-size: 13px; font-weight: 600; color: var(--primary-dark);" id="checkout-prod-stock-text">Stock: 120 kg available</div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="order-quantity">Quantity (KG)</label>
+                        <input class="form-input" type="number" step="0.1" id="order-quantity" required min="0.1" oninput="calculateTotal()" placeholder="e.g. 10">
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label" for="order-address">Delivery Address</label>
+                        <textarea class="form-input" id="order-address" required rows="3" placeholder="Enter delivery destination address"></textarea>
+                    </div>
+
+                    <div class="form-label">Payment Option</div>
+                    <div class="checkout-options">
+                        <div class="option-card active" id="pay-cod" onclick="selectPaymentMethod('cod')">
+                            <span style="font-size: 20px;">💵</span>
+                            Cash on Delivery
+                        </div>
+                        <div class="option-card" id="pay-card" onclick="selectPaymentMethod('card')">
+                            <span style="font-size: 20px;">💳</span>
+                            Card Payment
+                        </div>
+                    </div>
+
+                    <!-- Card Form Simulated -->
+                    <div class="card-details-form" id="card-details-box">
+                        <div class="form-group">
+                            <label class="form-label">Cardholder Name</label>
+                            <input class="form-input" type="text" id="card-name" placeholder="John Doe">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label">Card Number</label>
+                            <input class="form-input" type="text" id="card-number" placeholder="4000 1234 5678 9010" maxlength="19" oninput="formatCardNumber(this)">
+                        </div>
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px;">
+                            <div class="form-group">
+                                <label class="form-label">Expiry (MM/YY)</label>
+                                <input class="form-input" type="text" id="card-expiry" placeholder="12/28" maxlength="5" oninput="formatExpiry(this)">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label">CVV</label>
+                                <input class="form-input" type="password" id="card-cvv" placeholder="•••" maxlength="3">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="summary-box">
+                        <span>Grand Total:</span>
+                        <span id="checkout-total">₹ 0.00</span>
+                    </div>
+
+                    <button class="btn btn-primary" type="submit" style="width: 100%; padding: 14px; font-size: 16px; border-radius: var(--radius-md);">
+                        Confirm & Place Order
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- SUPPORT TICKET MODAL -->
+    <div class="modal-overlay" id="ticket-modal">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3 class="modal-title">New Support Ticket</h3>
+                <button class="modal-close" onclick="closeTicketModal()">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="ticket-form" onsubmit="handleTicketSubmit(event)">
+                    <div class="form-group">
+                        <label class="form-label" for="ticket-subject">Subject</label>
+                        <input class="form-input" type="text" id="ticket-subject" required placeholder="What is the issue about?">
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label" for="ticket-message">Describe Your Issue</label>
+                        <textarea class="form-input" id="ticket-message" required rows="5" placeholder="Details about your order query or general issue..."></textarea>
+                    </div>
+                    <button class="btn btn-primary" type="submit" style="width: 100%; padding: 12px;">Submit Ticket</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS Controllers -->
+    <script>
+        const API_URL = '/api/accounts';
+        let currentAuthMode = 'login';
+        let currentPaymentMethod = 'cod';
+        let catalog = [];
+        let orders = [];
+        let tickets = [];
+        let activeProduct = null;
+        let userProfile = null;
+
+        // Init System
+        document.addEventListener('DOMContentLoaded', () => {
+            initApp();
+            initTheme();
+        });
+
+        // Theme management
+        function initTheme() {
+            const savedTheme = localStorage.getItem('theme') || 'light';
+            document.body.setAttribute('data-theme', savedTheme);
+        }
+
+        function toggleTheme() {
+            const currentTheme = document.body.getAttribute('data-theme');
+            const newTheme = currentTheme === 'dark' ? 'light' : 'dark';
+            document.body.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+        }
+
+        // Authenticate check
+        async function initApp() {
+            const token = localStorage.getItem('token');
+            if (token) {
+                // Verify token and fetch profile
+                try {
+                    const res = await fetch(`${API_URL}/profile/`, {
+                        headers: { 'Authorization': `Bearer ${token}` }
+                    });
+                    if (res.ok) {
+                        userProfile = await res.json();
+                        setupAuthenticatedUI();
+                    } else {
+                        // Bad/Expired token
+                        logoutUser();
+                    }
+                } catch (e) {
+                    console.error("Connection failed: ", e);
+                    showToast("Could not connect to server", "danger");
+                }
+            } else {
+                setupAnonymousUI();
+            }
+        }
+
+        function showToast(message, type = 'success') {
+            const container = document.getElementById('alert-container');
+            const toast = document.createElement('div');
+            toast.className = `alert-toast ${type}`;
+            toast.innerHTML = `
+                <span style="font-size: 18px;">${type === 'success' ? '✅' : type === 'danger' ? '❌' : '⚠️'}</span>
+                <div>${message}</div>
+            `;
+            container.appendChild(toast);
+            
+            // Auto remove toast
+            setTimeout(() => {
+                toast.style.animation = 'slideIn 0.3s reverse forwards';
+                setTimeout(() => toast.remove(), 300);
+            }, 4000);
+        }
+
+        // Section switches
+        function showSection(sectionId) {
+            const sections = ['store-section', 'orders-section', 'tickets-section', 'recommendations-section'];
+            sections.forEach(id => {
+                document.getElementById(id).style.display = id === sectionId ? 'block' : 'none';
+            });
+
+            // Update Nav states
+            document.querySelectorAll('.sidebar-item').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            if (sectionId === 'store-section') document.getElementById('nav-store').classList.add('active');
+            if (sectionId === 'orders-section') {
+                document.getElementById('nav-orders').classList.add('active');
+                fetchOrders();
+            }
+            if (sectionId === 'tickets-section') {
+                document.getElementById('nav-tickets').classList.add('active');
+                fetchTickets();
+            }
+            if (sectionId === 'recommendations-section') {
+                document.getElementById('nav-recommendations').classList.add('active');
+                fetchRecommendations();
+            }
+        }
+
+        // Setup views
+        function setupAuthenticatedUI() {
+            document.getElementById('anonymous-landing').style.display = 'none';
+            document.getElementById('dashboard-hub').style.display = 'grid';
+            document.getElementById('auth-actions').style.display = 'none';
+            
+            const profileDisplay = document.getElementById('user-profile-widget');
+            profileDisplay.style.display = 'flex';
+            document.getElementById('profile-name-display').innerText = userProfile.name || userProfile.email;
+
+            if (userProfile.role !== 'buyer') {
+                showToast(`Logged in as ${userProfile.role}. Note: This UI is tailor-built for Buyers.`, 'warning');
+            }
+
+            fetchCatalog();
+            fetchOrders();
+            showSection('store-section');
+        }
+
+        function setupAnonymousUI() {
+            document.getElementById('anonymous-landing').style.display = 'block';
+            document.getElementById('dashboard-hub').style.display = 'none';
+            document.getElementById('auth-actions').style.display = 'block';
+            document.getElementById('user-profile-widget').style.display = 'none';
+        }
+
+        function logoutUser() {
+            localStorage.removeItem('token');
+            userProfile = null;
+            setupAnonymousUI();
+            showToast("Logged out successfully", "success");
+        }
+
+        // Auth Modals
+        function showAuthModal(mode) {
+            currentAuthMode = mode;
+            document.getElementById('auth-modal').style.display = 'flex';
+            toggleAuthMode(mode);
+        }
+
+        function closeAuthModal() {
+            document.getElementById('auth-modal').style.display = 'none';
+        }
+
+        function toggleAuthMode(mode) {
+            currentAuthMode = mode;
+            const fields = ['reg-name-group', 'reg-phone-group', 'reg-address-group', 'reg-role-group'];
+            const isReg = mode === 'register';
+
+            fields.forEach(id => {
+                document.getElementById(id).style.display = isReg ? 'block' : 'none';
+            });
+
+            document.getElementById('auth-form-title').innerText = isReg ? 'Create Account' : 'Welcome Back';
+            document.getElementById('auth-form-subtitle').innerText = isReg ? 'Register as a buyer to shop fertilizers' : 'Enter details to access storefront';
+            document.getElementById('auth-submit-btn').innerText = isReg ? 'Register Account' : 'Login';
+            document.getElementById('auth-switch-prompt').innerHTML = isReg ? 
+                `Already have an account? <a href="#" onclick="toggleAuthMode('login')">Login here</a>` :
+                `Don't have an account? <a href="#" onclick="toggleAuthMode('register')">Register here</a>`;
+        }
+
+        async function handleAuthSubmit(event) {
+            event.preventDefault();
+            const email = document.getElementById('auth-email').value;
+            const password = document.getElementById('auth-password').value;
+            
+            if (currentAuthMode === 'login') {
+                try {
+                    const res = await fetch(`${API_URL}/login/`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ email, password })
+                    });
+                    const data = await res.json();
+                    if (res.ok) {
+                        localStorage.setItem('token', data.access);
+                        userProfile = data.user;
+                        closeAuthModal();
+                        setupAuthenticatedUI();
+                        showToast(`Welcome back, ${userProfile.name}!`);
+                    } else {
+                        showToast(data.detail || "Invalid email or password", "danger");
+                    }
+                } catch (e) {
+                    showToast("Could not reach login gateway", "danger");
+                }
+            } else {
+                const name = document.getElementById('auth-name').value;
+                const phone = document.getElementById('auth-phone').value;
+                const address = document.getElementById('auth-address').value;
+                const role = document.getElementById('auth-role').value;
+
+                try {
+                    const res = await fetch(`${API_URL}/register/`, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify({ email, password, name, phone, address, role })
+                    });
+                    const data = await res.json();
+                    if (res.ok) {
+                        showToast("Registration successful! Logging in...", "success");
+                        // Auto Login
+                        const logRes = await fetch(`${API_URL}/login/`, {
+                            method: 'POST',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify({ email, password })
+                        });
+                        const logData = await logRes.json();
+                        if (logRes.ok) {
+                            localStorage.setItem('token', logData.access);
+                            userProfile = logData.user;
+                            closeAuthModal();
+                            setupAuthenticatedUI();
+                        }
+                    } else {
+                        showToast(Object.values(data).flat().join(', ') || "Registration failed", "danger");
+                    }
+                } catch (e) {
+                    showToast("Could not reach registration gateway", "danger");
+                }
+            }
+        }
+
+        // Fetch Product Catalog
+        async function fetchCatalog() {
+            const token = localStorage.getItem('token');
+            try {
+                const res = await fetch(`${API_URL}/fertilizer-stock/`, {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                if (res.ok) {
+                    catalog = await res.json();
+                    renderCatalog(catalog);
+                }
+            } catch (e) {
+                console.error("Error fetching catalog", e);
+            }
+        }
+
+        function renderCatalog(items) {
+            const grid = document.getElementById('catalog-grid');
+            grid.innerHTML = '';
+            
+            if (items.length === 0) {
+                grid.innerHTML = `<div class="empty-state" style="grid-column: 1/-1;">No fertilizers found.</div>`;
+                return;
+            }
+
+            items.forEach(item => {
+                const stock = parseFloat(item.quantity_kg);
+                const isLow = stock < 20;
+                const isOut = stock <= 0;
+                
+                // Assign a fertilizer emoji based on name features
+                let emoji = '🌱';
+                if (item.name.toLowerCase().includes('nitrogen') || item.name.toLowerCase().includes('green')) emoji = '🌿';
+                if (item.name.toLowerCase().includes('tuber') || item.name.toLowerCase().includes('potato')) emoji = '🥔';
+                if (item.name.toLowerCase().includes('tomato')) emoji = '🍅';
+                if (item.name.toLowerCase().includes('compost')) emoji = '🪱';
+
+                const card = document.createElement('div');
+                card.className = 'product-card';
+                card.innerHTML = `
+                    <div class="product-banner">
+                        ${emoji}
+                        <span class="stock-badge ${isOut ? 'low' : isLow ? 'warning' : ''}">
+                            ${isOut ? 'Out of Stock' : `${stock.toFixed(1)} kg available`}
+                        </span>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-name">${item.name}</h3>
+                        <div class="product-price">₹${parseFloat(item.price_per_kg).toFixed(2)} <span style="font-size: 13px; font-weight: 500; color: var(--gray-dark);">/ kg</span></div>
+                        <button class="btn btn-primary" style="width: 100%; margin-top: auto;" 
+                                onclick="openCheckout(${item.id})" ${isOut ? 'disabled' : ''}>
+                            ${isOut ? 'Unavailable' : 'Buy Now'}
+                        </button>
+                    </div>
+                `;
+                grid.appendChild(card);
+            });
+        }
+
+        function filterCatalog() {
+            const query = document.getElementById('search-bar').value.toLowerCase();
+            const sort = document.getElementById('sort-select').value;
+            
+            let filtered = catalog.filter(item => {
+                return item.name.toLowerCase().includes(query);
+            });
+
+            if (sort === 'price-low') {
+                filtered.sort((a, b) => parseFloat(a.price_per_kg) - parseFloat(b.price_per_kg));
+            } else if (sort === 'price-high') {
+                filtered.sort((a, b) => parseFloat(b.price_per_kg) - parseFloat(a.price_per_kg));
+            } else if (sort === 'stock') {
+                filtered.sort((a, b) => parseFloat(b.quantity_kg) - parseFloat(a.quantity_kg));
+            } else {
+                // Default order/recently updated
+                filtered.sort((a, b) => new Date(b.updated_at) - new Date(a.updated_at));
+            }
+
+            renderCatalog(filtered);
+        }
+
+        // Checkout Modals
+        function openCheckout(id) {
+            activeProduct = catalog.find(item => item.id === id);
+            if (!activeProduct) return;
+
+            document.getElementById('checkout-prod-title').innerText = activeProduct.name;
+            document.getElementById('checkout-prod-price-text').innerText = `Price: ₹${parseFloat(activeProduct.price_per_kg).toFixed(2)} / kg`;
+            document.getElementById('checkout-prod-stock-text').innerText = `Stock: ${parseFloat(activeProduct.quantity_kg).toFixed(1)} kg available`;
+            document.getElementById('checkout-fertilizer-id').value = activeProduct.id;
+            
+            // Preset values
+            document.getElementById('order-quantity').value = '';
+            document.getElementById('order-quantity').max = activeProduct.quantity_kg;
+            document.getElementById('order-address').value = userProfile.address || '';
+            document.getElementById('checkout-total').innerText = '₹ 0.00';
+            
+            // Emoji representation
+            let emoji = '🌱';
+            if (activeProduct.name.toLowerCase().includes('nitrogen') || activeProduct.name.toLowerCase().includes('green')) emoji = '🌿';
+            if (activeProduct.name.toLowerCase().includes('tuber') || activeProduct.name.toLowerCase().includes('potato')) emoji = '🥔';
+            if (activeProduct.name.toLowerCase().includes('tomato')) emoji = '🍅';
+            if (activeProduct.name.toLowerCase().includes('compost')) emoji = '🪱';
+            document.getElementById('checkout-prod-emoji').innerText = emoji;
+
+            selectPaymentMethod('cod');
+            document.getElementById('checkout-modal').style.display = 'flex';
+        }
+
+        function closeCheckoutModal() {
+            document.getElementById('checkout-modal').style.display = 'none';
+            document.getElementById('checkout-loader').style.display = 'none';
+        }
+
+        function calculateTotal() {
+            if (!activeProduct) return;
+            const qty = parseFloat(document.getElementById('order-quantity').value) || 0;
+            const price = parseFloat(activeProduct.price_per_kg);
+            const total = qty * price;
+            document.getElementById('checkout-total').innerText = `₹ ${total.toFixed(2)}`;
+
+            // Check stock validation warning in real-time
+            const qtyInput = document.getElementById('order-quantity');
+            const available = parseFloat(activeProduct.quantity_kg);
+            if (qty > available) {
+                qtyInput.style.borderColor = 'var(--danger)';
+            } else {
+                qtyInput.style.borderColor = '';
+            }
+        }
+
+        function selectPaymentMethod(method) {
+            currentPaymentMethod = method;
+            const codBtn = document.getElementById('pay-cod');
+            const cardBtn = document.getElementById('pay-card');
+            const cardForm = document.getElementById('card-details-box');
+
+            if (method === 'cod') {
+                codBtn.classList.add('active');
+                cardBtn.classList.remove('active');
+                cardForm.style.display = 'none';
+                
+                // Make card details non-required
+                setCardFieldsRequired(false);
+            } else {
+                cardBtn.classList.add('active');
+                codBtn.classList.remove('active');
+                cardForm.style.display = 'block';
+
+                setCardFieldsRequired(true);
+            }
+        }
+
+        function setCardFieldsRequired(isRequired) {
+            document.getElementById('card-name').required = isRequired;
+            document.getElementById('card-number').required = isRequired;
+            document.getElementById('card-expiry').required = isRequired;
+            document.getElementById('card-cvv').required = isRequired;
+        }
+
+        // Formats card number input
+        function formatCardNumber(input) {
+            let value = input.value.replace(/\s+/g, '').replace(/[^0-9]/gi, '');
+            let formatted = '';
+            for (let i = 0; i < value.length; i++) {
+                if (i > 0 && i % 4 === 0) formatted += ' ';
+                formatted += value[i];
+            }
+            input.value = formatted;
+        }
+
+        // Formats card expiry MM/YY
+        function formatExpiry(input) {
+            let value = input.value.replace(/[^0-9]/gi, '');
+            if (value.length > 2) {
+                input.value = value.slice(0, 2) + '/' + value.slice(2, 4);
+            } else {
+                input.value = value;
+            }
+        }
+
+        // Order submission
+        async function handlePlaceOrder(event) {
+            event.preventDefault();
+            const token = localStorage.getItem('token');
+            const fertilizer = parseInt(document.getElementById('checkout-fertilizer-id').value);
+            const quantity = parseFloat(document.getElementById('order-quantity').value);
+            const delivery_address = document.getElementById('order-address').value;
+            
+            // Real time stock validation
+            if (quantity > parseFloat(activeProduct.quantity_kg)) {
+                showToast(`Cannot order more than available stock (${activeProduct.quantity_kg}kg)`, "danger");
+                return;
+            }
+
+            const loader = document.getElementById('checkout-loader');
+            const loaderText = document.getElementById('checkout-loader-text');
+            
+            // Map payment choice to DB order statuses
+            let orderStatus = 'pending';
+            if (currentPaymentMethod === 'cod') {
+                orderStatus = 'cash_on_delivery';
+            }
+
+            const placeOrderAPI = async (finalStatus) => {
+                try {
+                    const res = await fetch(`${API_URL}/orders/`, {
+                        method: 'POST',
+                        headers: {
+                            'Content-Type': 'application/json',
+                            'Authorization': `Bearer ${token}`
+                        },
+                        body: JSON.stringify({
+                            fertilizer,
+                            quantity,
+                            delivery_address,
+                            status: finalStatus
+                        })
+                    });
+                    const data = await res.json();
+                    if (res.ok) {
+                        showToast("Order placed successfully!", "success");
+                        closeCheckoutModal();
+                        fetchCatalog(); // Refresh stock
+                        showSection('orders-section'); // Go to orders list
+                    } else {
+                        showToast(data.quantity ? data.quantity[0] : (data.detail || "Failed to place order"), "danger");
+                        loader.style.display = 'none';
+                    }
+                } catch (e) {
+                    showToast("Server connection error during ordering", "danger");
+                    loader.style.display = 'none';
+                }
+            };
+
+            if (currentPaymentMethod === 'card') {
+                // Show mock gateway connection
+                loader.style.display = 'flex';
+                loaderText.innerText = "Connecting to Gateway...";
+                
+                setTimeout(() => {
+                    loaderText.innerText = "Authorizing Card Details...";
+                    setTimeout(async () => {
+                        loaderText.innerText = "Payment Successful! Completing Order...";
+                        setTimeout(async () => {
+                            // On successful card simulation, status completes directly
+                            await placeOrderAPI('completed');
+                        }, 800);
+                    }, 1200);
+                }, 1000);
+            } else {
+                // COD directly creates order
+                await placeOrderAPI(orderStatus);
+            }
+        }
+
+        // Fetch Order History & Trackers
+        async function fetchOrders() {
+            const token = localStorage.getItem('token');
+            if (!token) return;
+
+            try {
+                const res = await fetch(`${API_URL}/orders/`, {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                if (res.ok) {
+                    orders = await res.json();
+                    renderOrders(orders);
+                }
+            } catch (e) {
+                console.error("Error fetching orders", e);
+            }
+        }
+
+        function renderOrders(orderList) {
+            const listContainer = document.getElementById('orders-list');
+            listContainer.innerHTML = '';
+
+            if (orderList.length === 0) {
+                listContainer.innerHTML = `<div class="empty-state">No orders placed yet.</div>`;
+                return;
+            }
+
+            orderList.forEach(order => {
+                const dateObj = new Date(order.created_at);
+                const formattedDate = dateObj.toLocaleDateString('en-US', {
+                    year: 'numeric', month: 'long', day: 'numeric',
+                    hour: '2-digit', minute: '2-digit'
+                });
+
+                // Calculate progress % and step states for Stepper
+                let stepPercent = 0;
+                let step1State = 'completed';
+                let step2State = '';
+                let step3State = '';
+
+                if (order.delivery_status === 'out_for_delivery') {
+                    stepPercent = 50;
+                    step2State = 'active';
+                } else if (order.delivery_status === 'delivered') {
+                    stepPercent = 100;
+                    step2State = 'completed';
+                    step3State = 'completed';
+                } else if (order.delivery_status === 'pending') {
+                    stepPercent = 0;
+                    step1State = 'active';
+                }
+
+                // Cancellation option
+                const isCancellable = (order.status === 'pending' || order.status === 'cash_on_delivery') && order.delivery_status === 'pending';
+
+                const card = document.createElement('div');
+                card.className = 'order-card';
+                card.innerHTML = `
+                    <div class="order-card-header">
+                        <div>
+                            <span class="order-id">Order #${order.id}</span>
+                            <div class="order-date">${formattedDate}</div>
+                        </div>
+                        <div style="display: flex; gap: 8px;">
+                            <span class="status-badge ${order.status}">${order.status.replace(/_/g, ' ')}</span>
+                            <span class="status-badge ${order.delivery_status}">${order.delivery_status.replace(/_/g, ' ')}</span>
+                        </div>
+                    </div>
+                    
+                    <div class="order-details-grid">
+                        <div>
+                            <div class="detail-item-title">Fertilizer Item</div>
+                            <div class="detail-item-value">${order.fertilizer_details ? order.fertilizer_details.name : 'Custom Mixture'}</div>
+                        </div>
+                        <div>
+                            <div class="detail-item-title">Quantity Ordered</div>
+                            <div class="detail-item-value">${parseFloat(order.quantity).toFixed(1)} kg</div>
+                        </div>
+                        <div>
+                            <div class="detail-item-title">Total Cost</div>
+                            <div class="detail-item-value">₹${parseFloat(order.total_price).toFixed(2)}</div>
+                        </div>
+                        <div>
+                            <div class="detail-item-title">Destination Address</div>
+                            <div class="detail-item-value">${order.delivery_address || 'Not specified'}</div>
+                        </div>
+                    </div>
+
+                    ${order.delivery_status !== 'cancelled' && order.status !== 'cancelled' ? `
+                    <div style="margin-top: 24px;">
+                        <div class="detail-item-title">Delivery Status Tracker</div>
+                        <div class="stepper-timeline">
+                            <div class="step-progress-bar" style="width: ${stepPercent}%"></div>
+                            
+                            <div class="stepper-node ${step1State}">
+                                <div class="stepper-dot">1</div>
+                                <div class="stepper-label">Ordered</div>
+                            </div>
+                            
+                            <div class="stepper-node ${step2State}">
+                                <div class="stepper-dot">2</div>
+                                <div class="stepper-label">Out for Delivery</div>
+                            </div>
+                            
+                            <div class="stepper-node ${step3State}">
+                                <div class="stepper-dot">3</div>
+                                <div class="stepper-label">Delivered</div>
+                            </div>
+                        </div>
+                    </div>
+                    ` : `
+                    <div style="background: #fee2e2; border-radius: var(--radius-sm); padding: 12px; font-weight: 600; color: var(--danger); text-align: center; margin-top: 12px;">
+                        🚫 This order has been cancelled and refunded.
+                    </div>
+                    `}
+
+                    ${isCancellable ? `
+                    <div style="display: flex; justify-content: flex-end; margin-top: 16px;">
+                        <button class="btn btn-secondary" style="color: var(--danger); border-color: rgba(239, 68, 68, 0.3);" 
+                                onclick="cancelOrder(${order.id})">
+                            Cancel Order & Refund Stock
+                        </button>
+                    </div>
+                    ` : ''}
+                `;
+                listContainer.appendChild(card);
+            });
+        }
+
+        async function cancelOrder(orderId) {
+            if (!confirm("Are you sure you want to cancel this order? This will refund the product stock immediately.")) return;
+            const token = localStorage.getItem('token');
+
+            try {
+                const res = await fetch(`${API_URL}/orders/${orderId}/`, {
+                    method: 'PATCH',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${token}`
+                    },
+                    body: JSON.stringify({ status: 'cancelled' })
+                });
+                if (res.ok) {
+                    showToast("Order cancelled & stock refunded successfully", "success");
+                    fetchOrders();
+                    fetchCatalog();
+                } else {
+                    const data = await res.json();
+                    showToast(data.error || "Cannot cancel order at this stage.", "danger");
+                }
+            } catch (e) {
+                showToast("Connection error during order cancellation", "danger");
+            }
+        }
+
+        // Support Tickets Logic
+        async function fetchTickets() {
+            const token = localStorage.getItem('token');
+            if (!token) return;
+
+            try {
+                const res = await fetch(`${API_URL}/support-tickets/`, {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                if (res.ok) {
+                    tickets = await res.json();
+                    renderTickets(tickets);
+                }
+            } catch (e) {
+                console.error("Error fetching support tickets", e);
+            }
+        }
+
+        function renderTickets(ticketList) {
+            const container = document.getElementById('tickets-list');
+            container.innerHTML = '';
+
+            if (ticketList.length === 0) {
+                container.innerHTML = `<div class="empty-state">No support tickets created yet.</div>`;
+                return;
+            }
+
+            ticketList.forEach(ticket => {
+                const card = document.createElement('div');
+                card.className = 'ticket-card';
+                card.innerHTML = `
+                    <div class="ticket-header">
+                        <span class="ticket-subject">${ticket.subject}</span>
+                        <span class="status-badge ${ticket.status}">${ticket.status}</span>
+                    </div>
+                    <p class="ticket-message">${ticket.message}</p>
+                    ${ticket.admin_response ? `
+                        <div class="ticket-admin-response">
+                            <div class="ticket-admin-title">Support Agent Response:</div>
+                            <div>${ticket.admin_response}</div>
+                        </div>
+                    ` : `
+                        <div style="font-size: 12px; font-style: italic; color: var(--gray-dark);">
+                            Waiting for support staff to respond...
+                        </div>
+                    `}
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function openTicketModal() {
+            document.getElementById('ticket-subject').value = '';
+            document.getElementById('ticket-message').value = '';
+            document.getElementById('ticket-modal').style.display = 'flex';
+        }
+
+        function closeTicketModal() {
+            document.getElementById('ticket-modal').style.display = 'none';
+        }
+
+        async function handleTicketSubmit(event) {
+            event.preventDefault();
+            const token = localStorage.getItem('token');
+            const subject = document.getElementById('ticket-subject').value;
+            const message = document.getElementById('ticket-message').value;
+
+            try {
+                const res = await fetch(`${API_URL}/support-tickets/`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${token}`
+                    },
+                    body: JSON.stringify({ subject, message })
+                });
+                if (res.ok) {
+                    showToast("Support ticket submitted!", "success");
+                    closeTicketModal();
+                    fetchTickets();
+                } else {
+                    showToast("Failed to submit support ticket", "danger");
+                }
+            } catch (e) {
+                showToast("Connection error during ticket submission", "danger");
+            }
+        }
+
+        // Recommendations System Logic
+        async function fetchRecommendations() {
+            const token = localStorage.getItem('token');
+            if (!token) return;
+
+            try {
+                const res = await fetch(`${API_URL}/recommendations/`, {
+                    headers: { 'Authorization': `Bearer ${token}` }
+                });
+                if (res.ok) {
+                    const data = await res.json();
+                    renderRecommendations(data);
+                }
+            } catch (e) {
+                console.error("Error fetching recommendations", e);
+            }
+        }
+
+        function renderRecommendations(list) {
+            const container = document.getElementById('recommendations-list');
+            container.innerHTML = '';
+
+            if (list.length === 0) {
+                container.innerHTML = `<div class="empty-state">No recommendations requested yet.</div>`;
+                return;
+            }
+
+            list.forEach(rec => {
+                const dateObj = new Date(rec.created_at || new Date());
+                const formattedDate = dateObj.toLocaleDateString('en-US', {
+                    year: 'numeric', month: 'short', day: 'numeric'
+                });
+
+                const fertName = rec.recommended_fertilizer_details ? rec.recommended_fertilizer_details.name : null;
+                const canBuy = rec.recommended_fertilizer && fertName;
+
+                const card = document.createElement('div');
+                card.className = 'ticket-card';
+                card.style.marginBottom = '16px';
+                card.innerHTML = `
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 12px; flex-wrap: wrap; gap: 8px;">
+                        <div>
+                            <span style="font-weight: 700; color: var(--dark); font-size: 16px;">🌱 Recommendation for ${rec.preferred_crop}</span>
+                            <div style="font-size: 12px; color: var(--gray-dark); margin-top: 4px;">Requested on ${formattedDate} | Soil: ${rec.soil_type} | Area: ${parseFloat(rec.area_acres).toFixed(2)} acres</div>
+                        </div>
+                        ${canBuy ? `
+                            <button class="btn btn-primary" style="padding: 6px 14px; font-size: 12px;" onclick="openCheckout(${rec.recommended_fertilizer})">
+                                🛒 Buy ${fertName}
+                            </button>
+                        ` : `
+                            <span style="font-size: 12px; font-style: italic; color: var(--gray-dark);">No product link</span>
+                        `}
+                    </div>
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; background: rgba(255, 255, 255, 0.4); padding: 12px; border-radius: var(--radius-sm); border: 1px solid var(--glass-border);">
+                        <div>
+                            <div style="font-size: 11px; text-transform: uppercase; color: var(--gray-dark);">Recommended Product</div>
+                            <div style="font-weight: 600; color: var(--dark);">${fertName || 'None'}</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 11px; text-transform: uppercase; color: var(--gray-dark);">Calculated Quantity</div>
+                            <div style="font-weight: 600; color: var(--primary-dark);">${parseFloat(rec.recommended_quantity_kg).toFixed(2)} kg</div>
+                        </div>
+                    </div>
+                    <p style="font-size: 13px; color: var(--gray-dark); margin-top: 12px; line-height: 1.4;">
+                        <strong>Agronomist Reason:</strong> ${rec.reason}
+                    </p>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        async function handleRecommendationSubmit(event) {
+            event.preventDefault();
+            const token = localStorage.getItem('token');
+            const preferred_crop = document.getElementById('rec-crop').value;
+            const soil_type = document.getElementById('rec-soil').value;
+            const area_acres = parseFloat(document.getElementById('rec-area').value);
+
+            const loader = document.getElementById('rec-loader');
+            const placeholder = document.getElementById('rec-result-placeholder');
+            const display = document.getElementById('rec-result-display');
+
+            loader.style.display = 'flex';
+
+            try {
+                const res = await fetch(`${API_URL}/recommendations/`, {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                        'Authorization': `Bearer ${token}`
+                    },
+                    body: JSON.stringify({ preferred_crop, soil_type, area_acres })
+                });
+                const data = await res.json();
+                if (res.ok) {
+                    showToast("Recommendation calculated successfully!", "success");
+                    
+                    const fertName = data.recommended_fertilizer_details ? data.recommended_fertilizer_details.name : 'None';
+                    document.getElementById('rec-result-title').innerText = fertName;
+                    document.getElementById('rec-result-qty').innerText = `${parseFloat(data.recommended_quantity_kg).toFixed(2)} kg`;
+                    document.getElementById('rec-result-reason').innerText = data.reason;
+
+                    const actionBox = document.getElementById('rec-result-action-box');
+                    actionBox.innerHTML = '';
+                    if (data.recommended_fertilizer && data.recommended_fertilizer_details) {
+                        actionBox.innerHTML = `
+                            <button class="btn btn-primary" style="width: 100%;" onclick="openCheckout(${data.recommended_fertilizer})">
+                                🛒 Buy ${fertName} Now
+                            </button>
+                        `;
+                    } else {
+                        actionBox.innerHTML = `
+                            <div style="font-size: 13px; font-style: italic; color: var(--gray-dark); text-align: center;">
+                                Recommended product is currently out of stock or unavailable.
+                            </div>
+                        `;
+                    }
+
+                    placeholder.style.display = 'none';
+                    display.style.display = 'block';
+
+                    // Refresh history
+                    fetchRecommendations();
+                    
+                    // Reset form
+                    document.getElementById('recommendation-form').reset();
+                } else {
+                    showToast(data.detail || "Failed to calculate recommendation.", "danger");
+                }
+            } catch (e) {
+                showToast("Connection error during recommendation request", "danger");
+            } finally {
+                loader.style.display = 'none';
+            }
+        }
+    </script>
+</body>
+</html>

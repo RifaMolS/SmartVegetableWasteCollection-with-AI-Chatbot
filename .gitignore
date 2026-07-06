@@ -1,0 +1,37 @@
+# Node / React
+**/node_modules/
+**/build/
+**/dist/
+.DS_Store
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python / Django
+**/__pycache__/
+*.py[cod]
+*$py.class
+**/db.sqlite3
+**/media/
+**/staticfiles/
+.venv/
+env/
+venv/
+ENV/
+
+# Project Specific Large files / Zips
+/frontend.zip
+/VegetableWasteScreenshots.zip
+/VeggieLoop_DFD_Level_1_Exact_Reference_Style.zip
+/VeggieLoop_DFD_Level_1_Reference_Style.zip
+/VeggieLoop_DFD_Level_1_Files.zip
+/frontend/
+.agents/
+.dfd-chrome-profile/
+.screenshot-chrome-profile/
+/VeggieLoop_Project_Screenshots/
